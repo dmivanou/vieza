@@ -1,0 +1,698 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Офлайн-пакет достопримечательности · профиль 1.0.0",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "packageId": {
+      "type": "string",
+      "pattern": "^by\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "edition": {
+      "enum": [
+        "review",
+        "public"
+      ]
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "locale": {
+      "const": "ru"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1
+    },
+    "stories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/story"
+      },
+      "minItems": 1
+    },
+    "pois": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/poi"
+      },
+      "minItems": 0
+    },
+    "scene": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/scene"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "packageId",
+    "revision",
+    "edition",
+    "asOf",
+    "locale",
+    "title",
+    "sources",
+    "stories",
+    "pois",
+    "scene"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^(https://|urn:field:)"
+        },
+        "kind": {
+          "enum": [
+            "osm",
+            "operator",
+            "field",
+            "heritage",
+            "directory"
+          ]
+        },
+        "asOf": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "rights": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "kind",
+        "asOf",
+        "rights",
+        "attribution"
+      ],
+      "additionalProperties": false
+    },
+    "coord": {
+      "type": "object",
+      "properties": {
+        "lat": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "lon": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        }
+      },
+      "required": [
+        "lat",
+        "lon"
+      ],
+      "additionalProperties": false
+    },
+    "entrance": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "$ref": "#/$defs/coord"
+        },
+        "kind": {
+          "const": "visitor_entrance"
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "verifiedOn": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "reviewBy": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "mode": {
+          "const": "walking"
+        },
+        "access": {
+          "const": "visitor_allowed"
+        }
+      },
+      "required": [
+        "position",
+        "kind",
+        "sourceId",
+        "verifiedOn",
+        "reviewBy",
+        "mode",
+        "access"
+      ],
+      "additionalProperties": false
+    },
+    "poi": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^poi\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "cafe",
+            "restaurant",
+            "shop",
+            "parking",
+            "toilet"
+          ]
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "position": {
+          "$ref": "#/$defs/coord"
+        },
+        "geometry": {
+          "enum": [
+            "node",
+            "outline_center"
+          ]
+        },
+        "confidence": {
+          "enum": [
+            "single_source",
+            "corroborated",
+            "field_checked"
+          ]
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+          },
+          "minItems": 0
+        },
+        "access": {
+          "enum": [
+            "unknown",
+            "yes",
+            "customers",
+            "permissive",
+            "private",
+            "no"
+          ]
+        },
+        "fee": {
+          "enum": [
+            "unknown",
+            "yes",
+            "no"
+          ]
+        },
+        "wheelchair": {
+          "enum": [
+            "unknown",
+            "yes",
+            "limited",
+            "no"
+          ]
+        },
+        "openingHoursRaw": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sceneAnchor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^anchor\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "route": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/entrance"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "sourceId",
+        "position",
+        "geometry",
+        "confidence",
+        "evidenceIds",
+        "access",
+        "fee",
+        "wheelchair",
+        "openingHoursRaw",
+        "sceneAnchor",
+        "route",
+        "facts"
+      ],
+      "additionalProperties": false
+    },
+    "story": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^story\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "checkedOn": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "rights": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sceneAnchor": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^anchor\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "route": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/entrance"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "facts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fact"
+          },
+          "minItems": 0
+        },
+        "position": {
+          "$ref": "#/$defs/coord"
+        },
+        "confidence": {
+          "enum": [
+            "single_source",
+            "corroborated",
+            "field_checked"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "text",
+        "sourceId",
+        "checkedOn",
+        "rights",
+        "sceneAnchor",
+        "route",
+        "facts",
+        "position",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "asset": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^assets/[a-z0-9_-]+\\.usdz$"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "rights": {
+          "type": "string",
+          "minLength": 1
+        },
+        "credit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rightsCheckedOn": {
+          "type": "string",
+          "format": "date",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "commercialUse": {
+          "const": "cleared"
+        }
+      },
+      "required": [
+        "path",
+        "sha256",
+        "rights",
+        "credit",
+        "origin",
+        "author",
+        "rightsCheckedOn",
+        "commercialUse"
+      ],
+      "additionalProperties": false
+    },
+    "control": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^control\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "role": {
+          "enum": [
+            "fit",
+            "check"
+          ]
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+        },
+        "position": {
+          "$ref": "#/$defs/coord"
+        },
+        "x": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "sourceId",
+        "position",
+        "x",
+        "z"
+      ],
+      "additionalProperties": false
+    },
+    "scene": {
+      "type": "object",
+      "properties": {
+        "asset": {
+          "$ref": "#/$defs/asset"
+        },
+        "origin": {
+          "$ref": "#/$defs/coord"
+        },
+        "controls": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/control"
+          },
+          "minItems": 4
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^anchor\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+              },
+              "entity": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_]+$"
+              }
+            },
+            "required": [
+              "id",
+              "entity"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "asset",
+        "origin",
+        "controls",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "fact": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "enum": [
+            "access",
+            "opening_hours",
+            "fee",
+            "price",
+            "wheelchair",
+            "seasonality"
+          ]
+        },
+        "state": {
+          "enum": [
+            "verified",
+            "reported",
+            "conflict",
+            "unknown"
+          ]
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^src\\.[a-z0-9]+([.-][a-z0-9]+)*$"
+          },
+          "minItems": 0
+        },
+        "checkedOn": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewBy": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date",
+              "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "key",
+        "state",
+        "value",
+        "sourceIds",
+        "checkedOn",
+        "reviewBy"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "verified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "checkedOn": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "reviewBy": {
+                "type": "string",
+                "format": "date",
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "reported"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sourceIds": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "enum": [
+                  "conflict",
+                  "unknown"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "state": {
+                "const": "conflict"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sourceIds": {
+                "minItems": 2,
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

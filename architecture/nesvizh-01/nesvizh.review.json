@@ -1,0 +1,672 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "by.nesvizh",
+  "revision": 1,
+  "edition": "review",
+  "asOf": "2026-11-19",
+  "locale": "ru",
+  "title": "Несвиж",
+  "sources": [
+    {
+      "id": "src.nesvizh.unesco1196",
+      "url": "https://whc.unesco.org/en/list/1196/",
+      "kind": "heritage",
+      "asOf": "2026-11-19",
+      "rights": "Фактическая справка в авторском пересказе. Фото и карты ЮНЕСКО не включены.",
+      "attribution": "UNESCO World Heritage Centre, объект 1196"
+    },
+    {
+      "id": "src.nesvizh.osm.node.10039204417",
+      "url": "https://www.openstreetmap.org/node/10039204417",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.4379603591",
+      "url": "https://www.openstreetmap.org/node/4379603591",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.11224777437",
+      "url": "https://www.openstreetmap.org/node/11224777437",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.6265152867",
+      "url": "https://www.openstreetmap.org/node/6265152867",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128272297",
+      "url": "https://www.openstreetmap.org/way/128272297",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.4635761915",
+      "url": "https://www.openstreetmap.org/node/4635761915",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.9178838924",
+      "url": "https://www.openstreetmap.org/node/9178838924",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.3007234810",
+      "url": "https://www.openstreetmap.org/node/3007234810",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.303168837",
+      "url": "https://www.openstreetmap.org/way/303168837",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1041340714",
+      "url": "https://www.openstreetmap.org/way/1041340714",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.428196894",
+      "url": "https://www.openstreetmap.org/way/428196894",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1388991916",
+      "url": "https://www.openstreetmap.org/way/1388991916",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.294714041",
+      "url": "https://www.openstreetmap.org/way/294714041",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1388991917",
+      "url": "https://www.openstreetmap.org/way/1388991917",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128272279",
+      "url": "https://www.openstreetmap.org/way/128272279",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1364254277",
+      "url": "https://www.openstreetmap.org/way/1364254277",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1569628739",
+      "url": "https://www.openstreetmap.org/way/1569628739",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.851912991",
+      "url": "https://www.openstreetmap.org/way/851912991",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.5790012860",
+      "url": "https://www.openstreetmap.org/node/5790012860",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.5790012865",
+      "url": "https://www.openstreetmap.org/node/5790012865",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.5790012876",
+      "url": "https://www.openstreetmap.org/node/5790012876",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story.nesvizh.castle",
+      "title": "Несвижский замок",
+      "text": "Несвижский замок был резиденцией Радзивиллов. В 2005 году ансамбль Радзивиллов в Несвиже вошёл в Список всемирного наследия ЮНЕСКО.",
+      "sourceId": "src.nesvizh.unesco1196",
+      "checkedOn": "2026-11-19",
+      "rights": "Фактическая справка в авторском пересказе. Фото и карты ЮНЕСКО не включены.",
+      "position": {
+        "lat": 53.22278,
+        "lon": 26.69139
+      },
+      "confidence": "single_source",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    }
+  ],
+  "pois": [
+    {
+      "id": "poi.nesvizh.osm.node.10039204417",
+      "name": "Дворцовое",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.10039204417",
+      "position": {
+        "lat": 53.222683,
+        "lon": 26.691108
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.4379603591",
+      "name": "Харчевня на Замковой",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.4379603591",
+      "position": {
+        "lat": 53.223118,
+        "lon": 26.689388
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Su 11:00-00:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "reported",
+          "value": "Mo-Su 11:00-00:00",
+          "sourceIds": [
+            "src.nesvizh.osm.node.4379603591"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.nesvizh.osm.node.11224777437",
+      "name": "ели",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.11224777437",
+      "position": {
+        "lat": 53.222746,
+        "lon": 26.693942
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.6265152867",
+      "name": "У каханки",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.6265152867",
+      "position": {
+        "lat": 53.22114,
+        "lon": 26.68496
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.128272297",
+      "name": "Кафе Парк",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.way.128272297",
+      "position": {
+        "lat": 53.221069,
+        "lon": 26.684781
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.4635761915",
+      "name": "Гетман",
+      "category": "restaurant",
+      "sourceId": "src.nesvizh.osm.node.4635761915",
+      "position": {
+        "lat": 53.222669,
+        "lon": 26.691572
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Su-Th 11:00-23:00; Fr-Sa 11:00-00:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "reported",
+          "value": "Su-Th 11:00-23:00; Fr-Sa 11:00-00:00",
+          "sourceIds": [
+            "src.nesvizh.osm.node.4635761915"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.nesvizh.osm.node.9178838924",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.nesvizh.osm.node.9178838924",
+      "position": {
+        "lat": 53.224563,
+        "lon": 26.690325
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.3007234810",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.nesvizh.osm.node.3007234810",
+      "position": {
+        "lat": 53.22385,
+        "lon": 26.698792
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.303168837",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.nesvizh.osm.way.303168837",
+      "position": {
+        "lat": 53.221704,
+        "lon": 26.683175
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Su 09:00-20:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "reported",
+          "value": "Mo-Su 09:00-20:00",
+          "sourceIds": [
+            "src.nesvizh.osm.way.303168837"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1041340714",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1041340714",
+      "position": {
+        "lat": 53.223707,
+        "lon": 26.689448
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.428196894",
+      "name": "Платная",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.428196894",
+      "position": {
+        "lat": 53.224399,
+        "lon": 26.689866
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1388991916",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1388991916",
+      "position": {
+        "lat": 53.226914,
+        "lon": 26.692086
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.294714041",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.294714041",
+      "position": {
+        "lat": 53.223605,
+        "lon": 26.684137
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1388991917",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1388991917",
+      "position": {
+        "lat": 53.227651,
+        "lon": 26.692518
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.128272279",
+      "name": "Платная",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.128272279",
+      "position": {
+        "lat": 53.221201,
+        "lon": 26.684147
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1364254277",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1364254277",
+      "position": {
+        "lat": 53.223214,
+        "lon": 26.683446
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1569628739",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1569628739",
+      "position": {
+        "lat": 53.224858,
+        "lon": 26.68405
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.851912991",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.851912991",
+      "position": {
+        "lat": 53.222817,
+        "lon": 26.683045
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.5790012860",
+      "name": "Kredens",
+      "category": "shop",
+      "sourceId": "src.nesvizh.osm.node.5790012860",
+      "position": {
+        "lat": 53.222606,
+        "lon": 26.691727
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "no",
+      "openingHoursRaw": "Oct-Apr Mo-Su 09:00-18:00; May-Sep Mo-Su 10:00-19:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "reported",
+          "value": "Oct-Apr Mo-Su 09:00-18:00; May-Sep Mo-Su 10:00-19:00",
+          "sourceIds": [
+            "src.nesvizh.osm.node.5790012860"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.nesvizh.osm.node.5790012865",
+      "name": "Крэдэнс",
+      "category": "shop",
+      "sourceId": "src.nesvizh.osm.node.5790012865",
+      "position": {
+        "lat": 53.222671,
+        "lon": 26.692432
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.5790012876",
+      "name": "Магазин",
+      "category": "shop",
+      "sourceId": "src.nesvizh.osm.node.5790012876",
+      "position": {
+        "lat": 53.220937,
+        "lon": 26.684818
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    }
+  ],
+  "scene": null
+}

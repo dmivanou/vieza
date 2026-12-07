@@ -1,0 +1,225 @@
+{
+  "sourceIteration": "08",
+  "sourceSHA256": "a1efd7aa9c2cb5dbf8bd0d5510c043079eabbdb8da675cd08f15f319a552068e",
+  "anchors": {
+    "ChurchEntrance": {
+      "role": "главная дверь костёла",
+      "source": "node/2594375355",
+      "latitude": 53.8892893,
+      "longitude": 25.3029601,
+      "xyz": [
+        0.006575292556160835,
+        0.39,
+        -232.54514852006136
+      ],
+      "prim": "/Lida/Anchors/ChurchEntrance"
+    },
+    "ChurchLabel": {
+      "role": "метка над притвором",
+      "source": "node/2594375355",
+      "latitude": 53.8892893,
+      "longitude": 25.3029601,
+      "xyz": [
+        0.006575292556160835,
+        6.0,
+        -232.54514852006136
+      ],
+      "prim": "/Lida/Anchors/ChurchLabel"
+    },
+    "Gediminas": {
+      "role": "основание статуи",
+      "source": "node/6579525082",
+      "latitude": 53.8884089,
+      "longitude": 25.3030648,
+      "xyz": [
+        6.890906518497704,
+        0.085,
+        -134.5540755497542
+      ],
+      "prim": "/Lida/Anchors/Gediminas"
+    },
+    "GediminasLabel": {
+      "role": "метка над всадником",
+      "source": "node/6579525082",
+      "latitude": 53.8884089,
+      "longitude": 25.3030648,
+      "xyz": [
+        6.890906518497704,
+        6.55,
+        -134.5540755497542
+      ],
+      "prim": "/Lida/Anchors/GediminasLabel"
+    },
+    "WestGate": {
+      "role": "плоскость западного прохода",
+      "source": "node/3900296032",
+      "latitude": 53.8869943,
+      "longitude": 25.3022573,
+      "xyz": [
+        -46.20458025205595,
+        2.718,
+        22.895006485929528
+      ],
+      "prim": "/Lida/Anchors/WestGate"
+    },
+    "WestGateLabel": {
+      "role": "метка западных ворот",
+      "source": "node/3900296032",
+      "latitude": 53.8869943,
+      "longitude": 25.3022573,
+      "xyz": [
+        -46.20458025205595,
+        8,
+        22.895006485929528
+      ],
+      "prim": "/Lida/Anchors/WestGateLabel"
+    },
+    "GateJunction": {
+      "role": "поворот к западным воротам",
+      "source": "node/1363467356",
+      "latitude": 53.8869807,
+      "longitude": 25.3019793,
+      "xyz": [
+        -64.48389334467147,
+        0.068,
+        24.408725922499432
+      ],
+      "prim": "/Lida/Anchors/GateJunction"
+    },
+    "SquareExit": {
+      "role": "выход из сквера",
+      "source": "node/1363467407",
+      "latitude": 53.8883503,
+      "longitude": 25.3030176,
+      "xyz": [
+        3.7873684681979927,
+        0.068,
+        -128.0317256220799
+      ],
+      "prim": "/Lida/Anchors/SquareExit"
+    },
+    "CastleCourt": {
+      "role": "центр двора",
+      "source": "relation/5755161",
+      "latitude": 53.8872,
+      "longitude": 25.30296,
+      "xyz": [
+        0,
+        2.64,
+        0
+      ],
+      "prim": "/Lida/Anchors/CastleCourt"
+    },
+    "Lake": {
+      "role": "точка на поверхности озера",
+      "source": "way/76235437",
+      "latitude": 53.88621170589254,
+      "longitude": 25.303416253468484,
+      "xyz": [
+        30,
+        -0.52,
+        110
+      ],
+      "prim": "/Lida/Anchors/Lake"
+    },
+    "TavlaiHouse": {
+      "role": "метка дома Тавлая",
+      "source": "way/281017274",
+      "latitude": 53.88644530268158,
+      "longitude": 25.30224520289937,
+      "xyz": [
+        -47,
+        7.6,
+        84
+      ],
+      "prim": "/Lida/Anchors/TavlaiHouse"
+    }
+  },
+  "metersPerUnit": 1,
+  "upAxis": "Y",
+  "anchorMaxAxisErrorsM": {
+    "ChurchEntrance": 0.0,
+    "ChurchLabel": 0.0,
+    "Gediminas": 0.0,
+    "GediminasLabel": 0.0,
+    "WestGate": 0.0,
+    "WestGateLabel": 0.0,
+    "GateJunction": 0.0,
+    "SquareExit": 0.0,
+    "CastleCourt": 0.0,
+    "Lake": 0.0,
+    "TavlaiHouse": 0.0
+  },
+  "overview": {
+    "prim": "/Lida/Cameras/TownOverview",
+    "eye": [
+      20.0,
+      1646.4265248102051,
+      1187.8402637805214
+    ],
+    "target": [
+      20.0,
+      0.0,
+      35.0
+    ],
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "lensMM": 77.57734913692867,
+    "sensorWidthMM": 36,
+    "aspect": 0.5742857142857143,
+    "viewport": [
+      402,
+      700
+    ],
+    "azimuthDeg": 0,
+    "elevationDeg": 55,
+    "horizontalFOVDegrees": 26.12598260743184,
+    "verticalFOVDegrees": 44.0,
+    "clippingRangeM": [
+      1,
+      4000
+    ],
+    "distanceM": 2009.9156637511314
+  },
+  "castleBounds": {
+    "minimum": [
+      -53.978858947753906,
+      0.035999998450279236,
+      -46.666961669921875
+    ],
+    "maximum": [
+      45.81869888305664,
+      32.68000030517578,
+      43.79631042480469
+    ],
+    "meshPaths": [
+      "/Lida/Geometry/Castle/M001",
+      "/Lida/Geometry/Castle/M003",
+      "/Lida/Geometry/Castle/M004",
+      "/Lida/Geometry/Castle/M005",
+      "/Lida/Geometry/Castle/M006",
+      "/Lida/Geometry/Castle/M007",
+      "/Lida/Geometry/Castle/M008",
+      "/Lida/Geometry/Castle/M010",
+      "/Lida/Geometry/Castle/M011",
+      "/Lida/Geometry/Castle/M012"
+    ]
+  },
+  "shore": {
+    "eye": [
+      26,
+      4.5,
+      147
+    ],
+    "target": [
+      -3,
+      9,
+      12
+    ],
+    "horizontalFOVDegrees": 49.55028113766384
+  },
+  "lightingSHA256": "8ac4cec25fd7dbadccf8e5056fd34b95db9ecbf6ac348c29d88e277cb9564084"
+}

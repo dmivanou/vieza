@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "by.mir",
+  "revision": 1,
+  "edition": "review",
+  "asOf": "2026-11-16",
+  "locale": "ru",
+  "title": "Мир",
+  "sources": [
+    {
+      "id": "src.unesco625",
+      "kind": "heritage",
+      "url": "https://whc.unesco.org/en/list/625/",
+      "asOf": "2026-11-16",
+      "rights": "Ссылка для проверки факта. Текст и изображения источника в пакет не включены.",
+      "attribution": "UNESCO World Heritage Centre, объект 625"
+    },
+    {
+      "id": "src.mirum",
+      "url": "https://www.openstreetmap.org/node/5302311091",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.wc",
+      "url": "https://www.openstreetmap.org/node/8503947484",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.park",
+      "url": "https://www.openstreetmap.org/way/549028648",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.museum",
+      "url": "https://mirzamak.by/visitors-disabilities",
+      "kind": "operator",
+      "asOf": "2026-11-16",
+      "rights": "Ссылка на сведения для посетителей. Фотографии и текст сайта не включены.",
+      "attribution": "Музей «Замковый комплекс „Мир“»"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story.mir.castle",
+      "title": "Мирский замок",
+      "text": "В 2000 году Мирский замок включили в Список всемирного наследия.",
+      "sourceId": "src.unesco625",
+      "checkedOn": "2026-11-16",
+      "rights": "Авторская формулировка для внутреннего ревью. Публикацию согласует редактор.",
+      "sceneAnchor": null,
+      "route": null,
+      "position": {
+        "lat": 53.451083,
+        "lon": 26.472722
+      },
+      "confidence": "single_source",
+      "facts": [
+        {
+          "key": "wheelchair",
+          "state": "verified",
+          "value": "Музей сообщает о частичной доступности зданий и территории. Въезд с улицы Замковой нужно заранее согласовать с администратором.",
+          "sourceIds": [
+            "src.museum"
+          ],
+          "checkedOn": "2026-11-16",
+          "reviewBy": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "pois": [
+    {
+      "id": "poi.mir.001",
+      "name": "Мирум",
+      "category": "cafe",
+      "sourceId": "src.mirum",
+      "position": {
+        "lat": 53.450994,
+        "lon": 26.469822
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Th 09:00-24:00; Fr-Su 09:00-01:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "reported",
+          "value": "Mo-Th 09:00-24:00; Fr-Su 09:00-01:00",
+          "sourceIds": [
+            "src.mirum"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.mir.002",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.wc",
+      "position": {
+        "lat": 53.450911,
+        "lon": 26.471096
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "fee",
+          "state": "reported",
+          "value": "По данным карты взимается плата.",
+          "sourceIds": [
+            "src.wc"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "reported",
+          "value": "В карте указан доступ для посетителей.",
+          "sourceIds": [
+            "src.wc"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.mir.003",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.park",
+      "position": {
+        "lat": 53.450672,
+        "lon": 26.470375
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "access",
+          "state": "unknown",
+          "value": null,
+          "sourceIds": [
+            "src.park"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    }
+  ],
+  "scene": null
+}

@@ -1,0 +1,121 @@
+{
+  "version": "1.0.0",
+  "origin": {
+    "lat": 53.451083,
+    "lon": 26.472722
+  },
+  "designControlsPath": "../../design/iteration-1/control-points.json",
+  "designControlsSha256": "7e0c42afb01201c5b1fbf55973ac583acaf63546da156be3e4c4ed0c5b5cc6c6",
+  "method": "WGS84 ECEF to ENU, h=0",
+  "sceneAxes": "x=east,y=up,z=-north",
+  "points": [
+    {
+      "id": "F1",
+      "label": "Северная вершина контура северо-западной башни",
+      "role": "fit",
+      "sourceObject": "node/2381156644",
+      "sourceUrl": "https://www.openstreetmap.org/node/2381156644",
+      "sourceAsOf": "2026-11-16",
+      "position": {
+        "lat": 53.4515765,
+        "lon": 26.4725525
+      },
+      "designEN": [
+        -11.236451,
+        54.936169
+      ],
+      "proposedModelNode": "fit_castle_nw",
+      "enuMetres": [
+        -11.261,
+        54.924
+      ],
+      "expectedSceneXZ": [
+        -11.261,
+        -54.924
+      ],
+      "measuredSceneXZ": null,
+      "status": "proposed_from_design_controls"
+    },
+    {
+      "id": "F2",
+      "label": "Общий узел Замковой и Красноармейской улиц",
+      "role": "fit",
+      "sourceObject": "node/275396136",
+      "sourceUrl": "https://www.openstreetmap.org/node/275396136",
+      "sourceAsOf": "2026-11-16",
+      "position": {
+        "lat": 53.4514257,
+        "lon": 26.4692669
+      },
+      "designEN": [
+        -229.044606,
+        38.149189
+      ],
+      "proposedModelNode": "fit_road_junction",
+      "enuMetres": [
+        -229.539,
+        38.146
+      ],
+      "expectedSceneXZ": [
+        -229.539,
+        -38.146
+      ],
+      "measuredSceneXZ": null,
+      "status": "proposed_from_design_controls"
+    },
+    {
+      "id": "F3",
+      "label": "Южная вершина контура юго-восточной башни",
+      "role": "fit",
+      "sourceObject": "node/2381156554",
+      "sourceUrl": "https://www.openstreetmap.org/node/2381156554",
+      "sourceAsOf": "2026-11-16",
+      "position": {
+        "lat": 53.4508115,
+        "lon": 26.4733206
+      },
+      "designEN": [
+        39.682238,
+        -30.223242
+      ],
+      "proposedModelNode": "fit_castle_se",
+      "enuMetres": [
+        39.768,
+        -30.216
+      ],
+      "expectedSceneXZ": [
+        39.768,
+        30.216
+      ],
+      "measuredSceneXZ": null,
+      "status": "proposed_from_design_controls"
+    },
+    {
+      "id": "C1",
+      "label": "Северо-западный угол часовни-усыпальницы",
+      "role": "check",
+      "sourceObject": "node/1418419493",
+      "sourceUrl": "https://www.openstreetmap.org/node/1418419493",
+      "sourceAsOf": "2026-11-16",
+      "position": {
+        "lat": 53.4515099,
+        "lon": 26.4752656
+      },
+      "designEN": [
+        168.619681,
+        47.522291
+      ],
+      "proposedModelNode": "check_chapel_nw",
+      "enuMetres": [
+        168.983,
+        47.515
+      ],
+      "expectedSceneXZ": [
+        168.983,
+        -47.515
+      ],
+      "measuredSceneXZ": null,
+      "status": "proposed_from_design_controls"
+    }
+  ]
+}

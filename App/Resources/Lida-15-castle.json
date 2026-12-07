@@ -1,0 +1,24 @@
+{
+  "asset": "Lida-15-gallery",
+  "reflection": "Lida-15-reflection",
+  "disableBasePrims": [
+    "/Lida/Geometry/Castle/M001",
+    "/Lida/Geometry/Castle/M004",
+    "/Lida/Geometry/Castle/M006",
+    "/Lida/Geometry/Castle/M007"
+  ],
+  "disableCourtyardPrims": [],
+  "gallery": {
+    "eye": [
+      24.5,
+      4.35,
+      -2.45
+    ],
+    "target": [
+      -2,
+      14.2,
+      34.8
+    ],
+    "horizontalFOVDegrees": 30
+  }
+}

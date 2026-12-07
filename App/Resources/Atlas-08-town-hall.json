@@ -1,0 +1,43 @@
+{
+  "atlasAnchor": {
+    "latitude": 53.90355762135291,
+    "longitude": 27.556108897261524,
+    "xyz": [
+      -29.35956455511785,
+      3.9622344970703125,
+      -44.87362208519049
+    ]
+  },
+  "anchorName": "TownHall",
+  "anchorXYZ": [
+    0,
+    0,
+    0
+  ],
+  "overview": {
+    "eye": [
+      -49,
+      39,
+      -67
+    ],
+    "target": [
+      0,
+      8,
+      0
+    ],
+    "horizontalFOVDegrees": 54
+  },
+  "facade": {
+    "eye": [
+      17,
+      5,
+      -58
+    ],
+    "target": [
+      2.3,
+      14,
+      -4
+    ],
+    "horizontalFOVDegrees": 44
+  }
+}

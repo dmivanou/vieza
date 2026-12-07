@@ -1,0 +1,47 @@
+{
+  "asset": "Lida-14-court",
+  "cameras": [
+    {
+      "id": "from_entry",
+      "eye": [
+        -46.35,
+        4.38,
+        23.85
+      ],
+      "target": [
+        14,
+        8,
+        -12
+      ],
+      "horizontalFOVDegrees": 78
+    },
+    {
+      "id": "back_to_gate",
+      "eye": [
+        -12,
+        5.8,
+        16
+      ],
+      "target": [
+        -46,
+        12,
+        27
+      ],
+      "horizontalFOVDegrees": 78
+    }
+  ],
+  "photoCamera": {
+    "id": "court_photo",
+    "eye": [
+      24.5,
+      4.35,
+      -2.45
+    ],
+    "target": [
+      -22,
+      10,
+      41
+    ],
+    "horizontalFOVDegrees": 60
+  }
+}

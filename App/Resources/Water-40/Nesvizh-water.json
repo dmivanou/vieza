@@ -1,0 +1,60 @@
+{
+  "extentEN": [
+    -813.4990234375,
+    -841.80517578125,
+    582.7020263671875,
+    383.34991455078125
+  ],
+  "textureSize": [
+    896,
+    786
+  ],
+  "northUp": true,
+  "alpha": "water coverage",
+  "red": "exposed wave strength",
+  "green": "moat shelter",
+  "blue": "bridge shelter",
+  "reflectionWeight": "Nesvizh-reflection.png",
+  "detailMasks": [
+    {
+      "file": "Nesvizh-detail-1-zones.png",
+      "extentEN": [
+        -318.41297164996524,
+        -141.949454720037,
+        -254.41297164996524,
+        -77.94945472003702
+      ]
+    },
+    {
+      "file": "Nesvizh-detail-2-zones.png",
+      "extentEN": [
+        -85.43163567083094,
+        13.960190451079896,
+        -21.431635670830943,
+        77.9601904510799
+      ]
+    }
+  ],
+  "bands": [
+    {
+      "wavelengthM": 2.6,
+      "directionEN": [
+        0.91,
+        0.415
+      ],
+      "speedMPerSecond": 0.32
+    },
+    {
+      "wavelengthM": 1.45,
+      "directionEN": [
+        -0.42,
+        0.908
+      ],
+      "speedMPerSecond": 0.19
+    }
+  ],
+  "openAmplitudeM": 0.047,
+  "shoreAmplitudeM": 0.006,
+  "moatAmplitudeM": 0.012,
+  "bridgeAmplitudeM": 0.003
+}

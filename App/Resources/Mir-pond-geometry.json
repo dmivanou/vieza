@@ -1,0 +1,15 @@
+{
+  "area": 36862.197343250795,
+  "waterTriangles": 69,
+  "reedTriangles": 1712,
+  "islandShrubClusters": 5,
+  "rushGroups": 72,
+  "surfaceY": 0.05099999877810478,
+  "extentEN": [
+    -36.393959045410156,
+    -191.66029357910156,
+    276.84161376953125,
+    -46.11820602416992
+  ],
+  "islandHoles": 1
+}

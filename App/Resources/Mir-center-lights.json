@@ -1,0 +1,136 @@
+{
+  "lights": [
+    {
+      "id": "center.ragneda.-1",
+      "position": [
+        -518.264,
+        1.42,
+        -263.39663
+      ],
+      "target": [
+        -518.6747,
+        0.15,
+        -263.66388
+      ],
+      "colorSRGB": [
+        1,
+        0.76,
+        0.49
+      ],
+      "intensityLumens": 710,
+      "radiusMetres": 8,
+      "innerAngleDegrees": 31,
+      "outerAngleDegrees": 67
+    },
+    {
+      "id": "center.ragneda.1",
+      "position": [
+        -514.69568,
+        1.42,
+        -268.88036
+      ],
+      "target": [
+        -515.10638,
+        0.15,
+        -269.14761
+      ],
+      "colorSRGB": [
+        1,
+        0.76,
+        0.49
+      ],
+      "intensityLumens": 710,
+      "radiusMetres": 8,
+      "innerAngleDegrees": 31,
+      "outerAngleDegrees": 67
+    },
+    {
+      "id": "center.likhtarik.-1",
+      "position": [
+        -423.29485,
+        2.34,
+        -273.58049
+      ],
+      "target": [
+        -422.86596,
+        0.79,
+        -273.34351
+      ],
+      "colorSRGB": [
+        1,
+        0.76,
+        0.49
+      ],
+      "intensityLumens": 710,
+      "radiusMetres": 8,
+      "innerAngleDegrees": 31,
+      "outerAngleDegrees": 67
+    },
+    {
+      "id": "center.likhtarik.1",
+      "position": [
+        -425.51958,
+        2.34,
+        -269.55426
+      ],
+      "target": [
+        -425.0907,
+        0.79,
+        -269.31728
+      ],
+      "colorSRGB": [
+        1,
+        0.76,
+        0.49
+      ],
+      "intensityLumens": 710,
+      "radiusMetres": 8,
+      "innerAngleDegrees": 31,
+      "outerAngleDegrees": 67
+    },
+    {
+      "id": "center.posad.-1",
+      "position": [
+        -522.88566,
+        2.34,
+        -466.5273
+      ],
+      "target": [
+        -522.66426,
+        0.79,
+        -466.96443
+      ],
+      "colorSRGB": [
+        1,
+        0.76,
+        0.49
+      ],
+      "intensityLumens": 710,
+      "radiusMetres": 8,
+      "innerAngleDegrees": 31,
+      "outerAngleDegrees": 67
+    },
+    {
+      "id": "center.posad.1",
+      "position": [
+        -518.78202,
+        2.34,
+        -464.44881
+      ],
+      "target": [
+        -518.56062,
+        0.79,
+        -464.88594
+      ],
+      "colorSRGB": [
+        1,
+        0.76,
+        0.49
+      ],
+      "intensityLumens": 710,
+      "radiusMetres": 8,
+      "innerAngleDegrees": 31,
+      "outerAngleDegrees": 67
+    }
+  ]
+}

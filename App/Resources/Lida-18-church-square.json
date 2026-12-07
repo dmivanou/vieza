@@ -1,0 +1,67 @@
+{
+  "asset": "Lida-18-church",
+  "root": "LidaChurchSquare18",
+  "requiredMeshes": [
+    "ExistingM033",
+    "ExistingM044",
+    "ExistingM050",
+    "ChurchSquareRoof",
+    "ChurchSquareLimestone",
+    "ChurchSquareWarmWhite",
+    "ChurchSquareOak",
+    "ChurchSquareWoodLight",
+    "ChurchSquareBurnished",
+    "ChurchSquareGlass",
+    "ChurchSquareSash",
+    "ChurchSquareIcon",
+    "ChurchSquareSquare",
+    "ChurchSquareFieldstone",
+    "ChurchSquareSpruce",
+    "ChurchSquareYew"
+  ],
+  "disableBasePrims": [
+    "/Lida/Geometry/TownNE/M033",
+    "/Lida/Geometry/TownNE/M044",
+    "/Lida/Geometry/TownNE/M050",
+    "/Lida/Geometry/TownNE/M040"
+  ],
+  "churchFocus": {
+    "eye": [
+      -27,
+      2.7,
+      -193
+    ],
+    "target": [
+      13,
+      9.2,
+      -232
+    ],
+    "horizontalFOVDegrees": 50
+  },
+  "markerBounds": {
+    "church": {
+      "minimum": [
+        -1.1553399562835693,
+        0.0,
+        -243.27381896972656
+      ],
+      "maximum": [
+        40.86206817626953,
+        22.100000381469727,
+        -221.1588592529297
+      ]
+    },
+    "gediminas": {
+      "minimum": [
+        -5.233932971954346,
+        0.0,
+        -148.46693420410156
+      ],
+      "maximum": [
+        18.665000915527344,
+        6.050000190734863,
+        -126.47225189208984
+      ]
+    }
+  }
+}

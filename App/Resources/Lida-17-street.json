@@ -1,0 +1,27 @@
+{
+  "asset": "Lida-17-tavlai",
+  "root": "LidaTavlai17",
+  "requiredMeshes": [
+    "Tavlai17Ivory",
+    "Tavlai17Iron",
+    "Tavlai17Patina",
+    "Tavlai17Bronze",
+    "Tavlai17Oxblood",
+    "Tavlai17Enamel",
+    "Tavlai17Paving",
+    "Tavlai17Limewash",
+    "Tavlai17Bark",
+    "Tavlai17Leaves",
+    "Tavlai17Foliage",
+    "Tavlai17Shrub",
+    "Tavlai17Timber",
+    "Tavlai17Glazing",
+    "Tavlai17Brass"
+  ],
+  "disableBasePrims": [],
+  "disableQuarterPrims": [
+    "/LidaQuarter12/Tavlai7/Metal",
+    "/LidaQuarter12/Tavlai7/Tin",
+    "/LidaQuarter12/Tavlai7/Ivory"
+  ]
+}

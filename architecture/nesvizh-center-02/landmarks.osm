@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<osm version="0.6" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+  <node id="1278492167" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2207751" lon="26.6835982" />
+  <node id="1278492184" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2206987" lon="26.6839976" />
+  <node id="1278492186" version="3" timestamp="2022-11-24T09:05:49Z" lat="53.2205007" lon="26.6840634" />
+  <node id="1278492196" version="4" timestamp="2022-11-24T09:29:13Z" lat="53.2206619" lon="26.6839656" />
+  <node id="1278492199" version="3" timestamp="2022-11-24T09:05:49Z" lat="53.2204935" lon="26.6840273" />
+  <node id="1278492210" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2204570" lon="26.6839598" />
+  <node id="1278492213" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2206114" lon="26.6834577" />
+  <node id="1278492223" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2206207" lon="26.6841002" />
+  <node id="1278492226" version="6" timestamp="2023-01-01T19:20:13Z" lat="53.2204987" lon="26.6838240" />
+  <node id="1278492234" version="3" timestamp="2022-11-24T09:05:49Z" lat="53.2205358" lon="26.6841016" />
+  <node id="1278492235" version="3" timestamp="2022-11-24T09:05:49Z" lat="53.2204707" lon="26.6837997" />
+  <node id="1278492243" version="3" timestamp="2022-11-24T09:05:49Z" lat="53.2205154" lon="26.6840888" />
+  <node id="1417930999" version="6" timestamp="2018-11-27T13:47:28Z" lat="53.2187314" lon="26.6813067" />
+  <node id="1417931001" version="7" timestamp="2019-01-05T12:01:49Z" lat="53.2188299" lon="26.6813150" />
+  <node id="1417931004" version="6" timestamp="2018-11-27T13:47:28Z" lat="53.2189393" lon="26.6807145" />
+  <node id="1417931005" version="7" timestamp="2019-01-05T12:01:49Z" lat="53.2189562" lon="26.6808802" />
+  <node id="1417931008" version="7" timestamp="2019-01-05T12:01:49Z" lat="53.2190747" lon="26.6816766" />
+  <node id="1417931011" version="7" timestamp="2019-01-05T12:01:49Z" lat="53.2191131" lon="26.6815444" />
+  <node id="1417931012" version="7" timestamp="2022-12-08T04:36:03Z" lat="53.2191271" lon="26.6814270" />
+  <node id="1417931015" version="8" timestamp="2022-12-08T04:36:03Z" lat="53.2191945" lon="26.6811890" />
+  <node id="1417931016" version="7" timestamp="2019-01-05T12:01:49Z" lat="53.2192303" lon="26.6811022" />
+  <node id="1417931018" version="7" timestamp="2019-01-05T12:01:49Z" lat="53.2192660" lon="26.6809792" />
+  <node id="2803457792" version="7" timestamp="2025-11-04T12:36:02Z" lat="53.2188960" lon="26.6800289" />
+  <node id="2803457793" version="7" timestamp="2025-11-04T12:36:02Z" lat="53.2189523" lon="26.6798337" />
+  <node id="2803457794" version="7" timestamp="2025-11-04T12:36:02Z" lat="53.2190239" lon="26.6801319" />
+  <node id="2803457795" version="7" timestamp="2025-11-04T12:36:02Z" lat="53.2190802" lon="26.6799367" />
+  <node id="6095574726" version="1" timestamp="2018-11-27T13:47:28Z" lat="53.2188945" lon="26.6807454" />
+  <node id="6095574727" version="1" timestamp="2018-11-27T13:47:28Z" lat="53.2187554" lon="26.6814180" />
+  <node id="10203447651" version="4" timestamp="2022-12-08T04:36:03Z" lat="53.2191527" lon="26.6813613" />
+  <node id="10203447652" version="4" timestamp="2022-12-08T04:36:03Z" lat="53.2191810" lon="26.6812608" />
+  <node id="10203448573" version="3" timestamp="2022-12-08T04:36:03Z" lat="53.2191755" lon="26.6812565" />
+  <node id="10206761264" version="3" timestamp="2022-12-08T04:36:03Z" lat="53.2191469" lon="26.6813567" />
+  <node id="10209423441" version="3" timestamp="2022-12-08T04:36:03Z" lat="53.2188875" lon="26.6812390" />
+  <node id="10209423442" version="2" timestamp="2022-12-08T04:36:03Z" lat="53.2189546" lon="26.6810007" />
+  <node id="10213873998" version="3" timestamp="2022-11-24T09:29:13Z" lat="53.2205829" lon="26.6840674" />
+  <node id="10213873999" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2205497" lon="26.6841016" />
+  <node id="10213874000" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2205667" lon="26.6840919" />
+  <node id="10213874001" version="3" timestamp="2022-11-24T09:29:13Z" lat="53.2204943" lon="26.6839923" />
+  <node id="10213874002" version="3" timestamp="2022-11-25T12:27:45Z" lat="53.2205186" lon="26.6836454" />
+  <node id="10213874003" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2204936" lon="26.6840112" />
+  <node id="10213874004" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2204958" lon="26.6840461" />
+  <node id="10213874005" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2205072" lon="26.6840774" />
+  <node id="10213874006" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2205252" lon="26.6840971" />
+  <node id="10213874007" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2205585" lon="26.6840981" />
+  <node id="10213874008" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2205755" lon="26.6840815" />
+  <node id="10213874012" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2205292" lon="26.6835642" />
+  <node id="10213874013" version="3" timestamp="2022-11-24T09:29:13Z" lat="53.2206491" lon="26.6834905" />
+  <node id="10213874014" version="5" timestamp="2023-01-01T19:20:13Z" lat="53.2207700" lon="26.6838149" />
+  <node id="10213874015" version="2" timestamp="2022-11-24T09:05:49Z" lat="53.2207372" lon="26.6835648" />
+  <node id="10216135280" version="2" timestamp="2023-01-01T19:20:13Z" lat="53.2207800" lon="26.6837809" />
+  <node id="10216135281" version="2" timestamp="2023-01-01T19:20:13Z" lat="53.2207670" lon="26.6837499" />
+  <node id="10216135286" version="2" timestamp="2023-01-01T19:20:13Z" lat="53.2205519" lon="26.6835633" />
+  <node id="10216135288" version="2" timestamp="2023-01-01T19:20:13Z" lat="53.2205188" lon="26.6835978" />
+  <node id="10216135289" version="2" timestamp="2023-01-01T19:20:13Z" lat="53.2205271" lon="26.6836183" />
+  <node id="10217013307" version="4" timestamp="2023-01-01T19:20:13Z" lat="53.2205733" lon="26.6835815" />
+  <node id="10217013308" version="3" timestamp="2023-01-01T19:20:13Z" lat="53.2207371" lon="26.6837224" />
+  <node id="10217013309" version="3" timestamp="2023-01-01T19:20:13Z" lat="53.2207551" lon="26.6838162" />
+  <node id="10219691896" version="3" timestamp="2022-12-08T04:36:03Z" lat="53.2191216" lon="26.6814227" />
+  <node id="10245983121" version="1" timestamp="2022-12-08T04:36:03Z" lat="53.2191890" lon="26.6811847" />
+  <node id="10253442786" version="1" timestamp="2022-12-11T16:29:08Z" lat="53.2190046" lon="26.6813309" />
+  <way id="112500236" version="24" timestamp="2026-06-03T19:36:10Z">
+    <nd ref="10213874015" />
+    <nd ref="1278492167" />
+    <nd ref="10217013308" />
+    <nd ref="10216135281" />
+    <nd ref="10216135280" />
+    <nd ref="10213874014" />
+    <nd ref="10217013309" />
+    <nd ref="1278492184" />
+    <nd ref="1278492196" />
+    <nd ref="1278492223" />
+    <nd ref="10213873998" />
+    <nd ref="10213874008" />
+    <nd ref="10213874000" />
+    <nd ref="10213874007" />
+    <nd ref="10213873999" />
+    <nd ref="1278492234" />
+    <nd ref="10213874006" />
+    <nd ref="1278492243" />
+    <nd ref="10213874005" />
+    <nd ref="1278492186" />
+    <nd ref="10213874004" />
+    <nd ref="1278492199" />
+    <nd ref="10213874003" />
+    <nd ref="10213874001" />
+    <nd ref="1278492210" />
+    <nd ref="1278492226" />
+    <nd ref="1278492235" />
+    <nd ref="10213874002" />
+    <nd ref="10216135289" />
+    <nd ref="10216135288" />
+    <nd ref="10213874012" />
+    <nd ref="10216135286" />
+    <nd ref="10217013307" />
+    <nd ref="1278492213" />
+    <nd ref="10213874013" />
+    <nd ref="10213874015" />
+    <tag k="addr:housenumber" v="5" />
+    <tag k="addr:street" v="вуліца Адама Міцкевіча" />
+    <tag k="building" v="church" />
+    <tag k="historic" v="church" />
+    <tag k="name" v="Касцёл Божага Цела (фарны)" />
+    <tag k="name:ru" v="Костёл Божьего Тела (фарный)" />
+    <tag k="start_date" v="1593;1705" />
+    <tag k="wikidata" v="Q1532456" />
+  </way>
+  <way id="128273247" version="26" timestamp="2026-05-30T07:05:21Z">
+    <nd ref="1417931012" />
+    <nd ref="10219691896" />
+    <nd ref="10253442786" />
+    <nd ref="10209423441" />
+    <nd ref="10209423442" />
+    <nd ref="10245983121" />
+    <nd ref="1417931015" />
+    <nd ref="10203448573" />
+    <nd ref="10203447652" />
+    <nd ref="10203447651" />
+    <nd ref="10206761264" />
+    <nd ref="1417931012" />
+    <tag k="addr:housenumber" v="3" />
+    <tag k="addr:street" v="Савецкая вуліца" />
+    <tag k="building" v="yes" />
+    <tag k="historic" v="building" />
+    <tag k="name" v="Нясвіжская ратуша" />
+    <tag k="name:ru" v="Ратуша" />
+    <tag k="start_date" v="~1596;1752;1836;1990s" />
+    <tag k="wikidata" v="Q3812749" />
+  </way>
+  <way id="128273254" version="17" timestamp="2025-01-11T15:48:36Z">
+    <nd ref="1417931011" />
+    <nd ref="1417931008" />
+    <nd ref="6095574727" />
+    <nd ref="1417930999" />
+    <nd ref="6095574726" />
+    <nd ref="1417931004" />
+    <nd ref="1417931018" />
+    <nd ref="1417931016" />
+    <nd ref="1417931005" />
+    <nd ref="1417931001" />
+    <nd ref="1417931011" />
+    <tag k="addr:housenumber" v="3" />
+    <tag k="addr:street" v="Савецкая вуліца" />
+    <tag k="building" v="retail" />
+    <tag k="historic" v="building" />
+    <tag k="name" v="Гандлёвыя рады" />
+    <tag k="name:ru" v="Торговые ряды" />
+  </way>
+  <way id="275688503" version="10" timestamp="2025-11-04T12:36:02Z">
+    <nd ref="2803457795" />
+    <nd ref="2803457793" />
+    <nd ref="2803457792" />
+    <nd ref="2803457794" />
+    <nd ref="2803457795" />
+    <tag k="addr:housenumber" v="4/2" />
+    <tag k="addr:street" v="вуліца Чапаева" />
+    <tag k="alt_name:ru" v="Дом на рынке" />
+    <tag k="building" v="yes" />
+    <tag k="historic" v="building" />
+    <tag k="name" v="Дом рамесніка" />
+    <tag k="name:ru" v="Дом ремесленника" />
+    <tag k="start_date" v="1721" />
+    <tag k="wikidata" v="Q13030667" />
+  </way>
+</osm>

@@ -1,0 +1,65 @@
+#include <metal_stdlib>
+using namespace metal;
+
+struct WaterUniforms {
+    float4 extentEN;
+    float4 detail1;
+    float4 detail2;
+    float4 band1;
+    float4 band2;
+    float4 amplitudes;
+    float4 eyeAndTime;
+    float4 light;
+};
+
+float4 localZones(texture2d<float> field, sampler s, float2 point, float4 extent, float4 fallback) {
+    if (extent.z <= extent.x || extent.w <= extent.y) { return fallback; }
+    float2 uv = (point - extent.xy) / (extent.zw - extent.xy);
+    if (any(uv < 0.0) || any(uv > 1.0)) { return fallback; }
+    float border = min(min(uv.x, uv.y), min(1.0 - uv.x, 1.0 - uv.y));
+    return mix(fallback, field.sample(s, float2(uv.x, 1.0 - uv.y)), smoothstep(0.0, 0.07, border));
+}
+
+float2 slopeForBand(float2 point, float4 wave, float time) {
+    const float tau = 6.2831853;
+    float phase = (dot(point, wave.xy) - wave.w * time) * tau / wave.z;
+    return wave.xy * (cos(phase) * tau / wave.z);
+}
+
+kernel void refinedWater(texture2d<float> color [[texture(0)]],
+                         texture2d<float> zones [[texture(1)]],
+                         texture2d<float> normalMap [[texture(2)]],
+                         texture2d<float> reflection [[texture(3)]],
+                         texture2d<float> bridge1 [[texture(4)]],
+                         texture2d<float> bridge2 [[texture(5)]],
+                         texture2d<half, access::write> output [[texture(6)]],
+                         constant WaterUniforms& u [[buffer(0)]],
+                         uint2 id [[thread_position_in_grid]]) {
+    if (id.x >= output.get_width() || id.y >= output.get_height()) { return; }
+    constexpr sampler linear(address::clamp_to_edge, filter::linear);
+    float2 uv = (float2(id) + 0.5) / float2(output.get_width(), output.get_height());
+    float2 point = mix(u.extentEN.xy, u.extentEN.zw, float2(uv.x, 1.0 - uv.y));
+    float4 mask = zones.sample(linear, uv);
+    mask = localZones(bridge1, linear, point, u.detail1, mask);
+    mask = localZones(bridge2, linear, point, u.detail2, mask);
+
+    float amplitude = mix(u.amplitudes.x, u.amplitudes.y, mask.r);
+    amplitude = mix(amplitude, u.amplitudes.z, mask.g);
+    amplitude = mix(amplitude, u.amplitudes.w, mask.b);
+    float2 slope = slopeForBand(point, u.band1, u.eyeAndTime.w)
+        + 0.6 * slopeForBand(point, u.band2, u.eyeAndTime.w);
+    float2 baked = normalMap.sample(linear, uv).xy * 2.0 - 1.0;
+    slope = amplitude * mask.a * slope + 0.22 * baked;
+    float3 normal = normalize(float3(-slope.x, 1, slope.y));
+
+    float3 view = normalize(u.eyeAndTime.xyz - float3(point.x, 0, -point.y));
+    float sky = 0.12 + 0.46 * powr(1.0 - saturate(dot(view, normal)), 2.8);
+    float3 reflected = reflect(-view, normal);
+    float facingSky = 0.65 + 0.35 * max(0.0, reflected.y);
+    float weight = reflection.sample(linear, clamp(uv + slope * 0.005, 0.0, 1.0)).r;
+    float3 wallTint = float3(0.49, 0.31, 0.22) * (0.20 + 0.45 * u.light.w);
+    float3 water = color.sample(linear, uv).rgb * u.light.w * (1.0 - 0.30 * mask.b);
+    float3 result = mix(water, u.light.rgb * facingSky, sky * (1.0 - 0.63 * mask.b));
+    result = mix(result, wallTint, 0.16 * weight * (1.0 - mask.b));
+    output.write(half4(half3(result), 1), id);
+}

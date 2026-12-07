@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "baseSHA256": "a1efd7aa9c2cb5dbf8bd0d5510c043079eabbdb8da675cd08f15f319a552068e",
+  "metersPerUnit": 1,
+  "phaseGain": {
+    "day": 0,
+    "sunset": 0.36,
+    "night": 1
+  },
+  "lights": [
+    {
+      "id": "southwest_tower",
+      "position": [
+        -43.0,
+        4.2,
+        62.0
+      ],
+      "target": [
+        -39.15789,
+        14.5737,
+        42.78945
+      ],
+      "colorSRGB": [
+        1,
+        0.87,
+        0.63
+      ],
+      "intensityLumens": 51000,
+      "radiusMetres": 60,
+      "innerAngleDegrees": 30,
+      "outerAngleDegrees": 51
+    },
+    {
+      "id": "south_curtain",
+      "position": [
+        18.0,
+        5.8,
+        68.0
+      ],
+      "target": [
+        13.02861,
+        9.97596,
+        38.17169
+      ],
+      "colorSRGB": [
+        1,
+        0.9,
+        0.72
+      ],
+      "intensityLumens": 66000,
+      "radiusMetres": 63,
+      "innerAngleDegrees": 33,
+      "outerAngleDegrees": 55
+    },
+    {
+      "id": "southwest_curtain",
+      "position": [
+        -16.0,
+        4.8,
+        64.0
+      ],
+      "target": [
+        -13.05941,
+        9.70099,
+        40.47525
+      ],
+      "colorSRGB": [
+        1,
+        0.9,
+        0.72
+      ],
+      "intensityLumens": 57000,
+      "radiusMetres": 56,
+      "innerAngleDegrees": 32,
+      "outerAngleDegrees": 54
+    },
+    {
+      "id": "northeast_tower",
+      "position": [
+        51.0,
+        5.0,
+        -15.0
+      ],
+      "target": [
+        37.80239,
+        15.41917,
+        -28.19761
+      ],
+      "colorSRGB": [
+        1,
+        0.9,
+        0.72
+      ],
+      "intensityLumens": 46000,
+      "radiusMetres": 55,
+      "innerAngleDegrees": 27,
+      "outerAngleDegrees": 46
+    },
+    {
+      "id": "west_curtain",
+      "position": [
+        -60.0,
+        3.4,
+        15.0
+      ],
+      "target": [
+        -48.27784,
+        8.23539,
+        16.46527
+      ],
+      "colorSRGB": [
+        1,
+        0.9,
+        0.72
+      ],
+      "intensityLumens": 19500,
+      "radiusMetres": 38,
+      "innerAngleDegrees": 23,
+      "outerAngleDegrees": 47
+    },
+    {
+      "id": "west_gate_street",
+      "position": [
+        -67.8,
+        3.14,
+        10.0
+      ],
+      "target": [
+        -66.03374,
+        0.05886,
+        11.96251
+      ],
+      "colorSRGB": [
+        1,
+        0.93,
+        0.82
+      ],
+      "intensityLumens": 1450,
+      "radiusMetres": 15,
+      "innerAngleDegrees": 28,
+      "outerAngleDegrees": 55
+    },
+    {
+      "id": "memorial_west",
+      "position": [
+        1.3,
+        4.7,
+        -131.5
+      ],
+      "target": [
+        3.85298,
+        0.085,
+        -134.54394
+      ],
+      "colorSRGB": [
+        1,
+        0.93,
+        0.82
+      ],
+      "intensityLumens": 2000,
+      "radiusMetres": 14,
+      "innerAngleDegrees": 22,
+      "outerAngleDegrees": 48
+    },
+    {
+      "id": "memorial_east",
+      "position": [
+        12.4,
+        4.7,
+        -132.4
+      ],
+      "target": [
+        9.84702,
+        0.085,
+        -134.7566
+      ],
+      "colorSRGB": [
+        1,
+        0.93,
+        0.82
+      ],
+      "intensityLumens": 2100,
+      "radiusMetres": 14,
+      "innerAngleDegrees": 22,
+      "outerAngleDegrees": 48
+    },
+    {
+      "id": "memorial_face",
+      "position": [
+        5.3,
+        1.2,
+        -140.5
+      ],
+      "target": [
+        6.39169,
+        1.98465,
+        -136.44027
+      ],
+      "colorSRGB": [
+        1,
+        0.91,
+        0.8
+      ],
+      "intensityLumens": 1800,
+      "radiusMetres": 11,
+      "innerAngleDegrees": 20,
+      "outerAngleDegrees": 40
+    },
+    {
+      "id": "gate_threshold",
+      "position": [
+        -51.5,
+        4.6,
+        24.6
+      ],
+      "target": [
+        -47.07176,
+        2.718,
+        22.91928
+      ],
+      "colorSRGB": [
+        1,
+        0.86,
+        0.67
+      ],
+      "intensityLumens": 960,
+      "radiusMetres": 11,
+      "innerAngleDegrees": 24,
+      "outerAngleDegrees": 47
+    },
+    {
+      "id": "lakeside_street",
+      "position": [
+        150.94962,
+        6.2,
+        23.16274
+      ],
+      "target": [
+        150.15087,
+        0.04,
+        23.7618
+      ],
+      "colorSRGB": [
+        1,
+        0.93,
+        0.82
+      ],
+      "intensityLumens": 3200,
+      "radiusMetres": 20,
+      "innerAngleDegrees": 30,
+      "outerAngleDegrees": 58
+    }
+  ]
+}

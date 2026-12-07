@@ -1,0 +1,43 @@
+{
+  "atlasAnchor": {
+    "latitude": 52.08139,
+    "longitude": 23.65639,
+    "xyz": [
+      -287.2923052760291,
+      1.9856376647949219,
+      157.74245277009223
+    ]
+  },
+  "gateAnchorName": "KholmGate",
+  "gateXYZ": [
+    0,
+    0,
+    0
+  ],
+  "overview": {
+    "eye": [
+      43,
+      35,
+      104
+    ],
+    "target": [
+      0,
+      3,
+      26
+    ],
+    "horizontalFOVDegrees": 49
+  },
+  "gate": {
+    "eye": [
+      2.2,
+      2.15,
+      68
+    ],
+    "target": [
+      0,
+      5.7,
+      8.8
+    ],
+    "horizontalFOVDegrees": 35
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "asset": "Belarus-01.usdz",
+  "root": "Belarus",
+  "boundsXZ": [
+    -319.75085205758006,
+    -295.4237484400889,
+    312.15630730714827,
+    251.65713224004887
+  ],
+  "anchors": {
+    "mir": {
+      "name": "Mir",
+      "xyz": [
+        -101.016255,
+        7.591894,
+        5.43933
+      ],
+      "longitude": 26.472722,
+      "latitude": 53.451083
+    },
+    "nesvizh": {
+      "name": "Nesvizh",
+      "xyz": [
+        -86.553328,
+        6.841288,
+        30.825747
+      ],
+      "longitude": 26.691388889,
+      "latitude": 53.222777778
+    },
+    "lida": {
+      "name": "Lida",
+      "xyz": [
+        -178.385914,
+        5.384254,
+        -43.054735
+      ],
+      "longitude": 25.30296,
+      "latitude": 53.8872
+    }
+  },
+  "projection": {
+    "name": "Equirectangular",
+    "radiusKm": 6371.0088,
+    "standardParallel": 53.5,
+    "centralMeridian": 28,
+    "latitudeOrigin": 53.5
+  }
+}

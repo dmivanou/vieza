@@ -1,0 +1,33 @@
+{
+  "asset": "Lida-19-shore",
+  "root": "LidaShore19",
+  "requiredMeshes": [
+    "RetainedM024",
+    "RetainedM018",
+    "RetainedM020",
+    "RetainedM085",
+    "Shore19Walk",
+    "Shore19Sward",
+    "Shore19Damp",
+    "Shore19Sedge",
+    "Shore19MeadowBlend",
+    "Shore19Straw",
+    "Shore19Rush",
+    "Shore19Gravel",
+    "Shore19OriginalWalk",
+    "Shore19Bark",
+    "Shore19Leaf"
+  ],
+  "disableBasePrims": [
+    "/Lida/Geometry/Landscape/M013",
+    "/Lida/Geometry/Landscape/M017",
+    "/Lida/Geometry/Landscape/M018",
+    "/Lida/Geometry/Landscape/M020",
+    "/Lida/Geometry/Landscape/M021",
+    "/Lida/Geometry/Landscape/M022",
+    "/Lida/Geometry/Landscape/M023",
+    "/Lida/Geometry/Landscape/M024",
+    "/Lida/Geometry/Landscape/M026",
+    "/Lida/Geometry/TownSE/M085"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "asset": "Lida-16-materials",
+  "disableBasePrims": [
+    "/Lida/Geometry/Castle/M012",
+    "/Lida/Geometry/Castle/M000"
+  ],
+  "disableCourtyardPrims": [
+    "/LidaCourt14/WallWalkBracesTimber",
+    "/LidaCourt14/ThresholdGranite",
+    "/LidaCourt14/CourtPathsPath"
+  ],
+  "disableGalleryPrims": [
+    "/LidaGallery15/Oak",
+    "/LidaGallery15/ShadowBrick",
+    "/LidaGallery15/Reveals",
+    "/LidaGallery15/RetainedM006"
+  ],
+  "sunsetGain": 0.54,
+  "nightGain": 0.94
+}

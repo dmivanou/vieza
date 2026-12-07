@@ -1,0 +1,32 @@
+# Публикуется только код, тесты и документация. Сборки, Blender, QA-кадры,
+# дизайн, референсы и 3D/медиа-ресурсы остаются локально.
+/*
+!/.gitignore
+!/.github/
+!/App/
+!/Tests/
+!/UITests/
+!/Viewer/
+!/tools/
+!/Vieza.xcodeproj/
+!/architecture/
+!/IOS.md
+!/REQUIREMENTS.md
+!/ROADMAP.md
+
+App/Resources/*.usdz
+App/Resources/*.bin
+App/Resources/*.dat
+App/Resources/*.m4a
+App/Resources/*.jpg
+App/Resources/*.jpeg
+App/Resources/*.png
+Viewer/**/*.usdz
+Viewer/**/*.png
+Viewer/**/*.jpg
+architecture/**/*.png
+architecture/**/*.jpg
+__pycache__/
+*.pyc
+xcuserdata/
+.DS_Store

@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "by.mir",
+  "revision": 5,
+  "edition": "review",
+  "asOf": "2026-11-19",
+  "locale": "ru",
+  "title": "Мир",
+  "sources": [
+    {
+      "id": "src.unesco625",
+      "kind": "heritage",
+      "url": "https://whc.unesco.org/en/list/625/",
+      "asOf": "2026-11-19",
+      "rights": "Ссылка для проверки факта. Текст и изображения источника в пакет не включены.",
+      "attribution": "UNESCO World Heritage Centre, объект 625"
+    },
+    {
+      "id": "src.mirum",
+      "url": "https://www.openstreetmap.org/node/5302311091",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.museum",
+      "url": "https://mirzamak.by/visitors-disabilities",
+      "kind": "operator",
+      "asOf": "2026-11-19",
+      "rights": "Ссылка на сведения для посетителей. Фотографии и текст сайта не включены.",
+      "attribution": "Музей «Замковый комплекс „Мир“»"
+    },
+    {
+      "id": "src.restaurant.osm",
+      "url": "https://www.openstreetmap.org/node/3012913733",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.restaurant.museum",
+      "url": "https://mirzamak.by/materials/restaurant",
+      "kind": "operator",
+      "asOf": "2026-11-16",
+      "rights": "Ссылка на музейные сведения. Фотографии и текст сайта не включены.",
+      "attribution": "Музей «Замковый комплекс „Мир“»"
+    },
+    {
+      "id": "src.museum.visit",
+      "kind": "operator",
+      "url": "https://mirzamak.by/materials/restaurant",
+      "asOf": "2026-11-19",
+      "rights": "Ссылка на опубликованные музеем часы. Текст карточки составлен для пилота.",
+      "attribution": "Музей «Замковый комплекс „Мир“», информация для посетителей"
+    },
+    {
+      "id": "src.park",
+      "url": "https://www.openstreetmap.org/way/549028648",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.005",
+      "url": "https://www.openstreetmap.org/way/915500665",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.gift.directory",
+      "kind": "directory",
+      "url": "https://yandex.by/maps/29634/grodno-district/house/Zk8YcgBjSkcDQFtpfXh0cH1qYA%3D%3D/inside/",
+      "attribution": "Яндекс Карты, организации по адресу Красноармейская, 2",
+      "asOf": "2026-11-19",
+      "rights": "Ссылка для сверки назначения и адреса. Геометрия из OSM."
+    },
+    {
+      "id": "src.006",
+      "url": "https://www.openstreetmap.org/node/10572806383",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL-1.0 • https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story.mir.castle",
+      "title": "Мирский замок",
+      "text": "Пять башен и замкнутый двор напоминают об оборонительном прошлом Мира. Замок строили и перестраивали несколько поколений: к готическим стенам добавились черты Ренессанса и барокко. В конце XIX века началось восстановление ансамбля, а вокруг замка разбили парк. В 2000 году комплекс вошёл в Список всемирного наследия ЮНЕСКО.",
+      "sourceId": "src.unesco625",
+      "checkedOn": "2026-11-19",
+      "rights": "Авторская формулировка для внутреннего ревью. Публикацию согласует редактор.",
+      "sceneAnchor": null,
+      "route": null,
+      "position": {
+        "lat": 53.451083,
+        "lon": 26.472722
+      },
+      "confidence": "single_source",
+      "facts": [
+        {
+          "key": "wheelchair",
+          "state": "verified",
+          "value": "Доступ к зданиям и территории частичный. В Северном корпусе на лифте можно спуститься на нулевой этаж к доступному санузлу.",
+          "sourceIds": [
+            "src.museum"
+          ],
+          "checkedOn": "2026-11-19",
+          "reviewBy": "2026-12-19"
+        },
+        {
+          "key": "opening_hours",
+          "state": "verified",
+          "value": "Музей открыт ежедневно с 10:00 до 19:00. Касса закрывается в 18:20.",
+          "sourceIds": [
+            "src.museum.visit"
+          ],
+          "checkedOn": "2026-11-19",
+          "reviewBy": "2026-12-19"
+        },
+        {
+          "key": "access",
+          "state": "verified",
+          "value": "Для посетителей, которым нужен подъезд на автомобиле, музей предлагает заранее согласовать въезд с улицы Замковой с администратором. Машину также можно оставить на стоянках на Красноармейской улице.",
+          "sourceIds": [
+            "src.museum"
+          ],
+          "checkedOn": "2026-11-19",
+          "reviewBy": "2026-12-19"
+        }
+      ]
+    }
+  ],
+  "pois": [
+    {
+      "id": "poi.mir.001",
+      "name": "Мирум",
+      "category": "cafe",
+      "sourceId": "src.mirum",
+      "position": {
+        "lat": 53.450994,
+        "lon": 26.469822
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Th 09:00-24:00; Fr-Su 09:00-01:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "reported",
+          "value": "Mo-Th 09:00-24:00; Fr-Su 09:00-01:00",
+          "sourceIds": [
+            "src.mirum"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.mir.004",
+      "name": "Княжеский двор",
+      "category": "restaurant",
+      "sourceId": "src.restaurant.osm",
+      "position": {
+        "lat": 53.451157,
+        "lon": 26.473228
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [
+        "src.restaurant.museum"
+      ],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Su 09:00-23:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "opening_hours",
+          "state": "verified",
+          "value": "Ежедневно с 09:00 до 23:00",
+          "sourceIds": [
+            "src.restaurant.museum"
+          ],
+          "checkedOn": "2026-11-16",
+          "reviewBy": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "poi.mir.003",
+      "name": "Стоянка на Красноармейской у замка",
+      "category": "parking",
+      "sourceId": "src.park",
+      "position": {
+        "lat": 53.450672,
+        "lon": 26.470375
+      },
+      "geometry": "outline_center",
+      "confidence": "corroborated",
+      "evidenceIds": [
+        "src.museum"
+      ],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "access",
+          "state": "unknown",
+          "value": null,
+          "sourceIds": [
+            "src.park"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ]
+    },
+    {
+      "id": "poi.mir.005",
+      "name": "Стоянка на Красноармейской у западного подхода",
+      "category": "parking",
+      "sourceId": "src.005",
+      "position": {
+        "lat": 53.451063,
+        "lon": 26.469981
+      },
+      "geometry": "outline_center",
+      "confidence": "corroborated",
+      "evidenceIds": [
+        "src.museum"
+      ],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.mir.006",
+      "name": "Сувениры в Мирском замке",
+      "category": "shop",
+      "sourceId": "src.006",
+      "position": {
+        "lat": 53.451348,
+        "lon": 26.472907
+      },
+      "geometry": "node",
+      "confidence": "corroborated",
+      "evidenceIds": [
+        "src.gift.directory"
+      ],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    }
+  ],
+  "scene": null
+}

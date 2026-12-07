@@ -1,0 +1,41 @@
+{
+  "extentEN": [
+    -36.393959045410156,
+    -191.66029357910156,
+    276.84161376953125,
+    -46.11820602416992
+  ],
+  "textureSize": [
+    640,
+    297
+  ],
+  "northUp": true,
+  "alpha": "water coverage",
+  "red": "exposed wave strength",
+  "green": "moat shelter",
+  "blue": "bridge shelter",
+  "reflectionWeight": "Mir-reflection.png",
+  "detailMasks": [],
+  "bands": [
+    {
+      "wavelengthM": 2.6,
+      "directionEN": [
+        0.91,
+        0.415
+      ],
+      "speedMPerSecond": 0.32
+    },
+    {
+      "wavelengthM": 1.45,
+      "directionEN": [
+        -0.42,
+        0.908
+      ],
+      "speedMPerSecond": 0.19
+    }
+  ],
+  "openAmplitudeM": 0.047,
+  "shoreAmplitudeM": 0.006,
+  "moatAmplitudeM": 0.012,
+  "bridgeAmplitudeM": 0.003
+}

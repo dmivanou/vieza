@@ -1,0 +1,63 @@
+#include <metal_stdlib>
+using namespace metal;
+
+struct ReflectionVertex { float4 position; float4 color; };
+struct ProjectedVertex { float4 position [[position]]; float4 color; };
+
+vertex ProjectedVertex projectCastle(uint id [[vertex_id]],
+    device const ReflectionVertex *vertices [[buffer(0)]], constant float4x4 &matrix [[buffer(1)]]) {
+    return { matrix * vertices[id].position, vertices[id].color };
+}
+
+fragment half4 reflectCastle(ProjectedVertex input [[stage_in]]) {
+    return half4(input.color);
+}
+
+struct WaterUniforms {
+    float4x4 reflection;
+    float4 boundsEN;
+    float4 eyeAndTime;
+    float4 heightAndFlags;
+};
+
+kernel void shadeLake(texture2d<float> color [[texture(0)]],
+                      texture2d<float> normalMap [[texture(1)]],
+                      texture2d<float> roughness [[texture(2)]],
+                      texture2d<float> exposure [[texture(3)]],
+                      texture2d<float> castle [[texture(4)]],
+                      texture2d<half, access::write> output [[texture(5)]],
+                      constant WaterUniforms &u [[buffer(0)]],
+                      uint2 id [[thread_position_in_grid]]) {
+    constexpr sampler linear(filter::linear, address::clamp_to_edge);
+    const float2 uv = (float2(id) + 0.5) / float2(output.get_width(), output.get_height());
+    const float open = exposure.sample(linear, uv).r;
+    const float r = roughness.sample(linear, uv).r;
+    const float2 en = mix(u.boundsEN.xy, u.boundsEN.zw, float2(uv.x, 1 - uv.y));
+    const float3 point = float3(en.x, u.heightAndFlags.x, -en.y);
+    const float t = u.eyeAndTime.w;
+    const float2 directionA = normalize(float2(1, 0.36));
+    const float2 directionB = normalize(float2(-0.35, 1));
+    const float phaseA = dot(en, directionA) * 2.5 - 2.3 * t;
+    const float phaseB = dot(en, directionB) * 4.1 - 2.85 * t;
+    const float2 wave = directionA * cos(phaseA) + 0.53 * directionB * cos(phaseB);
+    const float strength = mix(0.012, 0.047, open);
+    const float2 slope = wave * strength + (2 * normalMap.sample(linear, uv).xy - 1) * 0.12;
+    const float3 n = normalize(float3(-slope.x, 1, slope.y));
+    const float3 v = normalize(u.eyeAndTime.xyz - point);
+    const float fresnel = 0.04 + 0.88 * pow(1 - saturate(dot(v, n)), 3.0);
+    const float3 reflected = reflect(-v, n);
+    const float3 sky = mix(float3(0.34, 0.49, 0.61), float3(0.51, 0.63, 0.72), saturate(1 - reflected.y * 1.8));
+    const float4 clip = u.reflection * float4(point, 1);
+    const float2 mirrorUV = 0.5 + clip.xy / max(clip.w, 0.0001) * float2(0.5, -0.5)
+        + float2(slope.x, slope.y) * (0.54 + r);
+    float4 reflectedCastle = 0;
+    if (clip.w > 0 && all(mirrorUV > 0) && all(mirrorUV < 1) && u.heightAndFlags.y > 0) {
+        reflectedCastle = castle.sample(linear, mirrorUV);
+    }
+    const float3 reflectedLight = mix(sky, reflectedCastle.rgb, reflectedCastle.a * 0.94);
+    const float3 base = color.sample(linear, uv).rgb * (0.96 + wave.x * mix(0.025, 0.085, open));
+    const float3 sun = normalize(float3(-0.70, 0.66, 0.43));
+    const float highlight = pow(saturate(dot(reflected, sun)), mix(65.0, 28.0, r));
+    const float3 result = mix(base, reflectedLight, fresnel) + float3(0.14, 0.11, 0.07) * highlight;
+    output.write(half4(half3(result), 1), id);
+}

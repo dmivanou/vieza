@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "id": "src.nesvizh.museum.town-hall",
+      "url": "https://niasvizh.by/history/nesvizhskaya_ratusha/",
+      "kind": "operator",
+      "asOf": "2026-11-19",
+      "rights": "Авторский пересказ исторической справки. Изображения источника не включены.",
+      "attribution": "Музей-заповедник «Несвиж», история ратуши"
+    },
+    {
+      "id": "src.nesvizh.rctkum.market-house",
+      "url": "https://rctkum.by/data_%21/Marshruty/Kraev/Grodno/Marszrut_Spadczyna_Waczyma_Naszczadkau.pdf",
+      "kind": "directory",
+      "asOf": "2026-11-19",
+      "rights": "Авторский пересказ фактов из краеведческого маршрута. Изображения источника не включены.",
+      "attribution": "Краеведческий маршрут «Спадчына вачыма нашчадкаў», раздел о Несвиже"
+    },
+    {
+      "id": "src.nesvizh.museum.corpus-christi",
+      "url": "https://niasvizh.by/history/monasheskie_ordena/",
+      "kind": "operator",
+      "asOf": "2026-11-19",
+      "rights": "Авторский пересказ исторической справки. Изображения источника не включены.",
+      "attribution": "Музей-заповедник «Несвиж», история костёла Божьего Тела"
+    }
+  ],
+  "landmarks": [
+    {
+      "storyId": "story.nesvizh.town-hall",
+      "title": "Ратуша с торговыми рядами",
+      "text": "В конце XVI века в ратуше разместился городской магистрат Несвижа. При перестройке XVIII века торговые ряды продлили за ратушу. Они окружили её с трёх сторон и образовали П-образный двор.",
+      "sourceIds": ["src.nesvizh.museum.town-hall"],
+      "osmWays": [128273247, 128273254],
+      "blenderObjects": ["POI · Ратуша", "POI · Торговые ряды"],
+      "position": {"lat": 53.2190421, "lon": 26.6812148},
+      "anchorId": "anchor.nesvizh.town-hall",
+      "entity": "anchor_nesvizh_town_hall"
+    },
+    {
+      "storyId": "story.nesvizh.market-house",
+      "title": "Дом на рынке",
+      "text": "Барочный жилой дом 1721 года стоит у исторической Рыночной площади рядом с ратушей. Он также известен как Дом ремесленника.",
+      "sourceIds": ["src.nesvizh.rctkum.market-house"],
+      "osmWays": [275688503],
+      "blenderObjects": ["POI · Дом на рынке"],
+      "position": {"lat": 53.2189881, "lon": 26.6799828},
+      "anchorId": "anchor.nesvizh.market-house",
+      "entity": "anchor_nesvizh_market_house"
+    },
+    {
+      "storyId": "story.nesvizh.corpus-christi",
+      "title": "Костёл Божьего Тела",
+      "text": "Иезуитский храм возвели по проекту Яна Марии Бернардони. В его крипте находится родовая усыпальница Радзивиллов. Костёл входит в Несвижский ансамбль Всемирного наследия ЮНЕСКО.",
+      "sourceIds": ["src.nesvizh.museum.corpus-christi", "src.nesvizh.unesco1196"],
+      "osmWays": [112500236],
+      "blenderObjects": ["POI · Костёл Божьего Тела"],
+      "position": {"lat": 53.2206157, "lon": 26.6837905},
+      "anchorId": "anchor.nesvizh.corpus-christi",
+      "entity": "anchor_nesvizh_corpus_christi"
+    }
+  ]
+}

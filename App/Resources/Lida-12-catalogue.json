@@ -1,0 +1,327 @@
+{
+  "camera": {
+    "eye": [
+      -76,
+      39,
+      0
+    ],
+    "target": [
+      -60,
+      2.7,
+      79
+    ],
+    "horizontalFOVDegrees": 53
+  },
+  "disableBasePrims": [
+    "/Lida/Geometry/TownSE/M084",
+    "/Lida/Geometry/TownSW/M112",
+    "/Lida/Geometry/TownSW/M114",
+    "/Lida/Geometry/TownSW/M106",
+    "/Lida/Geometry/TownSW/M111",
+    "/Lida/Geometry/TownSW/M097",
+    "/Lida/Geometry/TownSW/M098",
+    "/Lida/Geometry/TownSW/M099",
+    "/Lida/Geometry/TownSW/M113",
+    "/Lida/Geometry/WestSquare07/LeafClusters0",
+    "/Lida/Geometry/WestSquare07/LeafClusters1",
+    "/Lida/Geometry/WestSquare07/LeafClusters2",
+    "/Lida/Geometry/WestSquare07/LeafClusters3"
+  ],
+  "retainedMeshes": [
+    "TownSE_M084",
+    "TownSW_M097",
+    "TownSW_M098",
+    "TownSW_M099",
+    "TownSW_M112",
+    "TownSW_M113",
+    "TownSW_M114",
+    "WestSquare07_LeafClusters0",
+    "WestSquare07_LeafClusters1",
+    "WestSquare07_LeafClusters2",
+    "WestSquare07_LeafClusters3"
+  ],
+  "facadeBounds": [
+    {
+      "minimum": [
+        -53.48827362060547,
+        -0.07999999821186066,
+        77.86663055419922
+      ],
+      "maximum": [
+        -41.08905029296875,
+        6.519999980926514,
+        91.55863952636719
+      ]
+    },
+    {
+      "minimum": [
+        -64.54157257080078,
+        -0.07999999821186066,
+        98.02845001220703
+      ],
+      "maximum": [
+        -40.6518669128418,
+        6.210000038146973,
+        120.97138214111328
+      ]
+    },
+    {
+      "minimum": [
+        -61.805458068847656,
+        -0.11999999731779099,
+        53.167354583740234
+      ],
+      "maximum": [
+        -38.49958419799805,
+        8.880000114440918,
+        65.28950500488281
+      ]
+    },
+    {
+      "minimum": [
+        -85.58403015136719,
+        -0.11999999731779099,
+        25.39006805419922
+      ],
+      "maximum": [
+        -71.32209777832031,
+        9.609999656677246,
+        45.92171096801758
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "hygge",
+      "title": "Хюгге",
+      "address": "Замковая ул., 3",
+      "category": "cafe",
+      "coordinate": {
+        "lat": 53.8868201,
+        "lon": 25.301803
+      },
+      "accuracy": "Точка места на карте. Вход не подтверждён.",
+      "entrance": null,
+      "world": [
+        -76.07613,
+        0,
+        42.28397
+      ],
+      "facadeEye": [
+        -62,
+        6.7,
+        35
+      ],
+      "references": [
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/3929359427"
+        },
+        {
+          "title": "Яндекс Карты",
+          "url": "https://yandex.by/maps/org/khyugge/97646551116/"
+        }
+      ]
+    },
+    {
+      "id": "big_smak",
+      "title": "Биг Смак",
+      "address": "Замковая ул., 3",
+      "category": "cafe",
+      "coordinate": {
+        "lat": 53.8868079,
+        "lon": 25.3016956
+      },
+      "accuracy": "Точка места на карте. Вход не подтверждён.",
+      "entrance": null,
+      "world": [
+        -83.138,
+        0,
+        43.64187
+      ],
+      "facadeEye": [
+        -62,
+        6.7,
+        35
+      ],
+      "references": [
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/4513363691"
+        },
+        {
+          "title": "CityMix",
+          "url": "https://citymix.by/lida/gastromix/bigsmak"
+        },
+        {
+          "title": "Яндекс Карты",
+          "url": "https://yandex.com/maps/org/245567730472/panorama/"
+        }
+      ]
+    },
+    {
+      "id": "grill1323",
+      "title": "Гриль-бар 1323",
+      "address": "Замковая ул., 9",
+      "category": "restaurant",
+      "coordinate": {
+        "lat": 53.8862162,
+        "lon": 25.3021686
+      },
+      "accuracy": "Точка внутри контура здания.",
+      "entrance": {
+        "title": "Примерное положение входа по фотографии",
+        "coordinate": {
+          "lat": 53.8862745,
+          "lon": 25.3020769
+        }
+      },
+      "world": [
+        -52.03686,
+        0,
+        109.49979
+      ],
+      "facadeEye": [
+        -72,
+        6,
+        87
+      ],
+      "references": [
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/604503150"
+        },
+        {
+          "title": "Яндекс Карты",
+          "url": "https://yandex.by/maps/org/gril_bar_1323/84149939853/"
+        },
+        {
+          "title": "Google Фото",
+          "url": "https://photos.app.goo.gl/NU62KvsFD57aEU8QA"
+        },
+        {
+          "title": "Фото из Яндекс Карт",
+          "url": "https://avatars.mds.yandex.net/get-altay/15153151/2a000001949ebf0b1cc4699a9836f5b8d400/XL"
+        },
+        {
+          "title": "Яндекс Карты",
+          "url": "https://yandex.by/maps/org/gril_bar_1323/84149939853/gallery/"
+        }
+      ]
+    },
+    {
+      "id": "tavlai",
+      "title": "Дом Валентина Тавлая",
+      "address": "Замковая ул., 7",
+      "category": "attraction",
+      "coordinate": {
+        "lat": 53.8864398,
+        "lon": 25.3022282
+      },
+      "accuracy": "Точка внутри контура здания.",
+      "entrance": {
+        "title": "Вход по карте и фотографии",
+        "coordinate": {
+          "lat": 53.8864435,
+          "lon": 25.3021601
+        }
+      },
+      "world": [
+        -48.11799,
+        0,
+        84.61246
+      ],
+      "facadeEye": [
+        -79,
+        7.8,
+        80
+      ],
+      "references": [
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/281017274"
+        },
+        {
+          "title": "Спадчына",
+          "url": "https://spadchyna.info/ru/belarus/horadnia-region/lida/3-zamkavaja-savieckaja-mickievica-streets/"
+        },
+        {
+          "title": "Google Фото",
+          "url": "https://photos.app.goo.gl/XPYdLNVwYeWct6tSA"
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/node/6222353415"
+        }
+      ]
+    },
+    {
+      "id": "parking_south",
+      "title": "Парковка у проспекта Победы",
+      "address": "Проспект Победы, рядом с гриль-баром «1323»",
+      "category": "parking",
+      "coordinate": {
+        "lat": 53.8860962,
+        "lon": 25.3018732
+      },
+      "accuracy": "Точка внутри площадки парковки. Уличный парковочный ряд, координата отдельного въезда не подтверждена.",
+      "entrance": null,
+      "world": [
+        -71.46028,
+        0,
+        122.85614
+      ],
+      "facadeEye": [
+        -112,
+        39,
+        86
+      ],
+      "references": [
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/121901696"
+        },
+        {
+          "title": "Яндекс Карты",
+          "url": "https://yandex.by/maps/org/gril_bar_1323/84149939853/panorama/"
+        },
+        {
+          "title": "Фото из Яндекс Карт",
+          "url": "https://avatars.mds.yandex.net/get-altay/16920891/2a0000019847551535734c88e6e0ff5d634e/XL"
+        }
+      ]
+    },
+    {
+      "id": "parking_west",
+      "title": "Парковочные места у Замковой",
+      "address": "Замковая ул., у дома № 4",
+      "category": "parking",
+      "coordinate": {
+        "lat": 53.8877154,
+        "lon": 25.3019731
+      },
+      "accuracy": "Точка внутри площадки парковки. Уличный ряд на карте. Примыкающий отрезок Замковой имеет в OSM тип pedestrian. Возможность проезда сегодня не подтверждена.",
+      "entrance": null,
+      "world": [
+        -64.89156,
+        0,
+        -57.36551
+      ],
+      "facadeEye": null,
+      "references": [
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/1330455378"
+        },
+        {
+          "title": "Яндекс Карты",
+          "url": "https://yandex.by/maps/org/vash_svadebny_stil/39292202142/panorama/"
+        },
+        {
+          "title": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/59392855"
+        }
+      ]
+    }
+  ]
+}

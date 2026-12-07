@@ -1,0 +1,1358 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "by.nesvizh",
+  "revision": 3,
+  "edition": "review",
+  "asOf": "2026-11-20",
+  "locale": "ru",
+  "title": "Несвиж",
+  "sources": [
+    {
+      "id": "src.nesvizh.unesco1196",
+      "url": "https://whc.unesco.org/en/list/1196/",
+      "kind": "heritage",
+      "asOf": "2026-11-19",
+      "rights": "Фактическая справка в авторском пересказе. Фото и карты ЮНЕСКО не включены.",
+      "attribution": "UNESCO World Heritage Centre, объект 1196"
+    },
+    {
+      "id": "src.nesvizh.osm.node.10039204417",
+      "url": "https://www.openstreetmap.org/node/10039204417",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.4379603591",
+      "url": "https://www.openstreetmap.org/node/4379603591",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.11224777437",
+      "url": "https://www.openstreetmap.org/node/11224777437",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.6265152867",
+      "url": "https://www.openstreetmap.org/node/6265152867",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128272297",
+      "url": "https://www.openstreetmap.org/way/128272297",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.4635761915",
+      "url": "https://www.openstreetmap.org/node/4635761915",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.9178838924",
+      "url": "https://www.openstreetmap.org/node/9178838924",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.3007234810",
+      "url": "https://www.openstreetmap.org/node/3007234810",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.303168837",
+      "url": "https://www.openstreetmap.org/way/303168837",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1041340714",
+      "url": "https://www.openstreetmap.org/way/1041340714",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.428196894",
+      "url": "https://www.openstreetmap.org/way/428196894",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1388991916",
+      "url": "https://www.openstreetmap.org/way/1388991916",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.294714041",
+      "url": "https://www.openstreetmap.org/way/294714041",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1388991917",
+      "url": "https://www.openstreetmap.org/way/1388991917",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128272279",
+      "url": "https://www.openstreetmap.org/way/128272279",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1364254277",
+      "url": "https://www.openstreetmap.org/way/1364254277",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1569628739",
+      "url": "https://www.openstreetmap.org/way/1569628739",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.851912991",
+      "url": "https://www.openstreetmap.org/way/851912991",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.5790012860",
+      "url": "https://www.openstreetmap.org/node/5790012860",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.5790012865",
+      "url": "https://www.openstreetmap.org/node/5790012865",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.node.5790012876",
+      "url": "https://www.openstreetmap.org/node/5790012876",
+      "kind": "osm",
+      "asOf": "2026-11-15",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.museum.town-hall",
+      "url": "https://niasvizh.by/history/nesvizhskaya_ratusha/",
+      "kind": "operator",
+      "asOf": "2026-11-19",
+      "rights": "Авторский пересказ исторической справки. Изображения источника не включены.",
+      "attribution": "Музей-заповедник «Несвиж», история ратуши"
+    },
+    {
+      "id": "src.nesvizh.rctkum.market-house",
+      "url": "https://rctkum.by/data_%21/Marshruty/Kraev/Grodno/Marszrut_Spadczyna_Waczyma_Naszczadkau.pdf",
+      "kind": "directory",
+      "asOf": "2026-11-19",
+      "rights": "Авторский пересказ фактов из краеведческого маршрута. Изображения источника не включены.",
+      "attribution": "Краеведческий маршрут «Спадчына вачыма нашчадкаў», раздел о Несвиже"
+    },
+    {
+      "id": "src.nesvizh.museum.corpus-christi",
+      "url": "https://niasvizh.by/history/monasheskie_ordena/",
+      "kind": "operator",
+      "asOf": "2026-11-19",
+      "rights": "Авторский пересказ исторической справки. Изображения источника не включены.",
+      "attribution": "Музей-заповедник «Несвиж», история костёла Божьего Тела"
+    },
+    {
+      "id": "src.nesvizh.osm.way.112500236",
+      "url": "https://www.openstreetmap.org/way/112500236",
+      "kind": "osm",
+      "asOf": "2026-11-19",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128273247",
+      "url": "https://www.openstreetmap.org/way/128273247",
+      "kind": "osm",
+      "asOf": "2026-11-19",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128273254",
+      "url": "https://www.openstreetmap.org/way/128273254",
+      "kind": "osm",
+      "asOf": "2026-11-19",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.275688503",
+      "url": "https://www.openstreetmap.org/way/275688503",
+      "kind": "osm",
+      "asOf": "2026-11-19",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128273504",
+      "url": "https://www.openstreetmap.org/way/128273504",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.way.128273504",
+      "url": "https://whc.unesco.org/uploads/nominations/1196.pdf",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.node.1555819665",
+      "url": "https://www.openstreetmap.org/node/1555819665",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.node.1555819665",
+      "url": "https://yandex.by/maps/org/monastyr_benediktinok/106121333064/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.way.275688113",
+      "url": "https://www.openstreetmap.org/way/275688113",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.way.275688113",
+      "url": "https://whc.unesco.org/uploads/nominations/1196.pdf",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.node.4273167290",
+      "url": "https://www.openstreetmap.org/node/4273167290",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.node.4273167290",
+      "url": "https://yandex.by/maps/org/skarbnitsa/1382350559/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.review.node.4635761915",
+      "url": "https://yandex.com/maps/org/getman/113769519313/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.node.2333396883",
+      "url": "https://www.openstreetmap.org/node/2333396883",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.node.2333396883",
+      "url": "https://chabarok-nesvizh.relax.by/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.node.2333396880",
+      "url": "https://www.openstreetmap.org/node/2333396880",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.node.2333396880",
+      "url": "https://nesvizh-hotel.by/restoran-i-banketnyj-zal",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.review.node.6265152867",
+      "url": "https://yandex.by/maps/org/u_kakhanki/106497723567/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.relation.14560689",
+      "url": "https://www.openstreetmap.org/relation/14560689",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.relation.14560689",
+      "url": "https://ldd.by/pinsk-kleck-nesvizh-velopohod-po-belarusi-2026/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.way.128273320",
+      "url": "https://www.openstreetmap.org/way/128273320",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.way.128273320",
+      "url": "https://whc.unesco.org/uploads/nominations/1196.pdf",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.review.node.10039204417",
+      "url": "https://yandex.by/maps/org/kafe_dvortsovoye/115371777079/panorama/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.review.way.128272279",
+      "url": "https://yandex.by/maps/org/avtomobilnaya_parkovka/50741750041/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.review.way.428196894",
+      "url": "https://yandex.by/maps/org/avtomobilnaya_parkovka/84890629190/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.review.way.1364254277",
+      "url": "https://yandex.by/maps/org/avtomobilnaya_parkovka/140042039146/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.way.384747688",
+      "url": "https://www.openstreetmap.org/way/384747688",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.way.384747688",
+      "url": "https://yandex.by/maps/org/avtomobilnaya_parkovka/137701028824/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.way.1172666792",
+      "url": "https://www.openstreetmap.org/way/1172666792",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.way.1172666792",
+      "url": "https://yandex.by/maps/org/avtomobilnaya_parkovka/53648347464/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    },
+    {
+      "id": "src.nesvizh.osm.way.974538832",
+      "url": "https://www.openstreetmap.org/way/974538832",
+      "kind": "osm",
+      "asOf": "2026-11-20",
+      "rights": "ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    },
+    {
+      "id": "src.nesvizh.review.way.974538832",
+      "url": "https://yandex.by/maps/org/avtomobilnaya_parkovka/206845962152/",
+      "kind": "directory",
+      "asOf": "2026-11-20",
+      "rights": "Публичная страница для сверки фактов. Изображения и текст страницы не включены.",
+      "attribution": "Источник подтверждения объекта"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story.nesvizh.castle",
+      "title": "Несвижский замок",
+      "text": "Несвижский замок был резиденцией Радзивиллов. В 2005 году ансамбль Радзивиллов в Несвиже вошёл в Список всемирного наследия ЮНЕСКО.",
+      "sourceId": "src.nesvizh.unesco1196",
+      "checkedOn": "2026-11-19",
+      "rights": "Фактическая справка в авторском пересказе. Фото и карты ЮНЕСКО не включены.",
+      "position": {
+        "lat": 53.22278,
+        "lon": 26.69139
+      },
+      "confidence": "single_source",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "story.nesvizh.town-hall",
+      "title": "Ратуша с торговыми рядами",
+      "text": "В конце XVI века в ратуше разместился городской магистрат Несвижа. При перестройке XVIII века торговые ряды продлили за ратушу. Они окружили её с трёх сторон и образовали П-образный двор.",
+      "sourceId": "src.nesvizh.museum.town-hall",
+      "checkedOn": "2026-11-19",
+      "rights": "Авторский пересказ исторической справки. Изображения источника не включены.",
+      "position": {
+        "lat": 53.2190421,
+        "lon": 26.6812148
+      },
+      "confidence": "corroborated",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "story.nesvizh.market-house",
+      "title": "Дом на рынке",
+      "text": "Барочный жилой дом 1721 года стоит у исторической Рыночной площади рядом с ратушей. Он также известен как Дом ремесленника.",
+      "sourceId": "src.nesvizh.rctkum.market-house",
+      "checkedOn": "2026-11-19",
+      "rights": "Авторский пересказ фактов из краеведческого маршрута. Изображения источника не включены.",
+      "position": {
+        "lat": 53.2189881,
+        "lon": 26.6799828
+      },
+      "confidence": "corroborated",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "story.nesvizh.corpus-christi",
+      "title": "Костёл Божьего Тела",
+      "text": "Иезуитский храм возвели по проекту Яна Марии Бернардони. В его крипте находится родовая усыпальница Радзивиллов. Костёл входит в Несвижский ансамбль Всемирного наследия ЮНЕСКО.",
+      "sourceId": "src.nesvizh.museum.corpus-christi",
+      "checkedOn": "2026-11-19",
+      "rights": "Авторский пересказ исторической справки. Изображения источника не включены.",
+      "position": {
+        "lat": 53.2206157,
+        "lon": 26.6837905
+      },
+      "confidence": "corroborated",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    }
+  ],
+  "pois": [
+    {
+      "id": "poi.nesvizh.osm.node.10039204417",
+      "name": "Кафе «Дворцовое»",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.10039204417",
+      "position": {
+        "lat": 53.222683,
+        "lon": 26.691108
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Яндекс Карты подтверждают кафе и адрес на территории музея-заповедника.",
+          "sourceIds": [
+            "src.nesvizh.review.node.10039204417"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "text": "Кафе на территории дворцового комплекса.\n\nЗамковая ул., 2"
+    },
+    {
+      "id": "poi.nesvizh.osm.node.4379603591",
+      "name": "Харчевня на Замковой",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.4379603591",
+      "position": {
+        "lat": 53.223118,
+        "lon": 26.689388
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Su 11:00-00:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.11224777437",
+      "name": "ели",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.11224777437",
+      "position": {
+        "lat": 53.222746,
+        "lon": 26.693942
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.6265152867",
+      "name": "У Каханки",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.node.6265152867",
+      "position": {
+        "lat": 53.22114,
+        "lon": 26.68496
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Яндекс Карты подтверждают название, категорию и адрес кафе.",
+          "sourceIds": [
+            "src.nesvizh.review.node.6265152867"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "text": "Кафе на улице Гейсика по пути от центра к дворцу.\n\nул. Гейсика, 2А, корп. 1"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.128272297",
+      "name": "Кафе Парк",
+      "category": "cafe",
+      "sourceId": "src.nesvizh.osm.way.128272297",
+      "position": {
+        "lat": 53.221069,
+        "lon": 26.684781
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.4635761915",
+      "name": "Гетман",
+      "category": "restaurant",
+      "sourceId": "src.nesvizh.osm.node.4635761915",
+      "position": {
+        "lat": 53.222669,
+        "lon": 26.691572
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Su-Th 11:00-23:00; Fr-Sa 11:00-00:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Яндекс Карты подтверждают ресторан на территории комплекса. Название и контакт совпадают с OSM.",
+          "sourceIds": [
+            "src.nesvizh.review.node.4635761915"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "text": "Ресторан на территории дворцового комплекса Несвижа.\n\nЗамковая ул., 2"
+    },
+    {
+      "id": "poi.nesvizh.osm.node.9178838924",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.nesvizh.osm.node.9178838924",
+      "position": {
+        "lat": 53.224563,
+        "lon": 26.690325
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.3007234810",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.nesvizh.osm.node.3007234810",
+      "position": {
+        "lat": 53.22385,
+        "lon": 26.698792
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.303168837",
+      "name": "Туалет",
+      "category": "toilet",
+      "sourceId": "src.nesvizh.osm.way.303168837",
+      "position": {
+        "lat": 53.221704,
+        "lon": 26.683175
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": "Mo-Su 09:00-20:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1041340714",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1041340714",
+      "position": {
+        "lat": 53.223707,
+        "lon": 26.689448
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.428196894",
+      "name": "Парковка у Старого парка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.428196894",
+      "position": {
+        "lat": 53.224399,
+        "lon": 26.689866
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Точка карточки Яндекс Карт 53.224498, 26.690092 лежит внутри контура OSM; данные совпадают по назначению.",
+          "sourceIds": [
+            "src.nesvizh.review.way.428196894"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "verified",
+          "value": "Стоянка с публичным доступом",
+          "sourceIds": [
+            "src.nesvizh.osm.way.428196894",
+            "src.nesvizh.review.way.428196894"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "text": "Открытая автомобильная стоянка на Замковой улице, севернее дворца.\n\nЗамковая ул., 9"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1388991916",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1388991916",
+      "position": {
+        "lat": 53.226914,
+        "lon": 26.692086
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.294714041",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.294714041",
+      "position": {
+        "lat": 53.223605,
+        "lon": 26.684137
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1388991917",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1388991917",
+      "position": {
+        "lat": 53.227651,
+        "lon": 26.692518
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.128272279",
+      "name": "Парковка на улице Мицкевича",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.128272279",
+      "position": {
+        "lat": 53.221201,
+        "lon": 26.684147
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Точка карточки Яндекс Карт 53.221364, 26.684017 лежит внутри контура OSM; обе карты подтверждают стоянку.",
+          "sourceIds": [
+            "src.nesvizh.review.way.128272279"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "verified",
+          "value": "Стоянка с публичным доступом",
+          "sourceIds": [
+            "src.nesvizh.osm.way.128272279",
+            "src.nesvizh.review.way.128272279"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "text": "Открытая автомобильная стоянка на подходе к дворцу со стороны исторического центра.\n\nул. Мицкевича"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1364254277",
+      "name": "Парковка к северу от костёла",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1364254277",
+      "position": {
+        "lat": 53.223214,
+        "lon": 26.683446
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "no",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Точка карточки Яндекс Карт 53.223174, 26.683494 лежит внутри соответствующего контура OSM.",
+          "sourceIds": [
+            "src.nesvizh.review.way.1364254277"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "verified",
+          "value": "Стоянка с публичным доступом",
+          "sourceIds": [
+            "src.nesvizh.osm.way.1364254277",
+            "src.nesvizh.review.way.1364254277"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "text": "Открытая автомобильная площадка к северу от исторического центра."
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1569628739",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.1569628739",
+      "position": {
+        "lat": 53.224858,
+        "lon": 26.68405
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.851912991",
+      "name": "Парковка",
+      "category": "parking",
+      "sourceId": "src.nesvizh.osm.way.851912991",
+      "position": {
+        "lat": 53.222817,
+        "lon": 26.683045
+      },
+      "geometry": "outline_center",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "yes",
+      "fee": "yes",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.5790012860",
+      "name": "Kredens",
+      "category": "shop",
+      "sourceId": "src.nesvizh.osm.node.5790012860",
+      "position": {
+        "lat": 53.222606,
+        "lon": 26.691727
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "no",
+      "openingHoursRaw": "Oct-Apr Mo-Su 09:00-18:00; May-Sep Mo-Su 10:00-19:00",
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.5790012865",
+      "name": "Крэдэнс",
+      "category": "shop",
+      "sourceId": "src.nesvizh.osm.node.5790012865",
+      "position": {
+        "lat": 53.222671,
+        "lon": 26.692432
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.node.5790012876",
+      "name": "Магазин",
+      "category": "shop",
+      "sourceId": "src.nesvizh.osm.node.5790012876",
+      "position": {
+        "lat": 53.220937,
+        "lon": 26.684818
+      },
+      "geometry": "node",
+      "confidence": "single_source",
+      "evidenceIds": [],
+      "access": "unknown",
+      "fee": "unknown",
+      "wheelchair": "unknown",
+      "openingHoursRaw": null,
+      "sceneAnchor": null,
+      "route": null,
+      "facts": []
+    },
+    {
+      "id": "poi.nesvizh.osm.way.128273504",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Номинационное досье ЮНЕСКО указывает браму в перечне сохранившихся объектов исторического центра.",
+          "sourceIds": [
+            "src.nesvizh.review.way.128273504"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Слуцкая брама",
+      "category": "attraction",
+      "position": {
+        "lat": 53.2180034,
+        "lon": 26.6855193
+      },
+      "text": "Сохранившиеся городские ворота на исторической дороге в сторону Слуцка. Через нижний ярус проходит арка.",
+      "sourceId": "src.nesvizh.osm.way.128273504"
+    },
+    {
+      "id": "poi.nesvizh.osm.node.1555819665",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Яндекс Карты подтверждают название и адрес комплекса; он также отмечен в номинационном досье ЮНЕСКО.",
+          "sourceIds": [
+            "src.nesvizh.review.node.1555819665"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Монастырь бенедиктинок",
+      "category": "attraction",
+      "position": {
+        "lat": 53.2158745,
+        "lon": 26.6817789
+      },
+      "text": "Бывший монастырский комплекс у улицы Чкалова. Его территория узнаваема по многоярусной надвратной башне.\n\nул. Чкалова, 8",
+      "sourceId": "src.nesvizh.osm.node.1555819665"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.275688113",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Досье ЮНЕСКО перечисляет монастырь бернардинцев среди исторических объектов в буферной зоне.",
+          "sourceIds": [
+            "src.nesvizh.review.way.275688113"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Монастырь бернардинцев",
+      "category": "attraction",
+      "position": {
+        "lat": 53.2221988,
+        "lon": 26.6798305
+      },
+      "text": "Сохранившийся корпус бывшего монастыря бернардинцев в историческом центре Несвижа.",
+      "sourceId": "src.nesvizh.osm.way.275688113"
+    },
+    {
+      "id": "poi.nesvizh.osm.node.4273167290",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Яндекс Карты подтверждают название, тип и адрес. По карточке заведение находится рядом с ратушей.",
+          "sourceIds": [
+            "src.nesvizh.review.node.4273167290"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Скарбница",
+      "category": "restaurant",
+      "position": {
+        "lat": 53.2196159,
+        "lon": 26.6818491
+      },
+      "text": "Ресторан на Советской улице рядом с ратушей и торговыми рядами.\n\nСоветская ул., 8",
+      "sourceId": "src.nesvizh.osm.node.4273167290"
+    },
+    {
+      "id": "poi.nesvizh.osm.node.2333396883",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Страница заведения подтверждает кафе и адрес, те же сведения есть в карточке Яндекс Карт.",
+          "sourceIds": [
+            "src.nesvizh.review.node.2333396883"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Карчма «Чабарок»",
+      "category": "cafe",
+      "position": {
+        "lat": 53.2208023,
+        "lon": 26.6806287
+      },
+      "text": "Кафе на Ленинской улице в историческом центре Несвижа.\n\nЛенинская ул., 13",
+      "sourceId": "src.nesvizh.osm.node.2333396883"
+    },
+    {
+      "id": "poi.nesvizh.osm.node.2333396880",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Сайт гостиницы и отдельная карточка Яндекс Карт подтверждают название и заведение в здании. В OSM точка в этом здании обозначена общим названием Cafe.",
+          "sourceIds": [
+            "src.nesvizh.review.node.2333396880"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Кафе «Несвиж»",
+      "category": "cafe",
+      "position": {
+        "lat": 53.2184025,
+        "lon": 26.6805811
+      },
+      "text": "Кафе на первом этаже гостиницы «Несвиж» на Белорусской улице.\n\nБелорусская ул., 7",
+      "sourceId": "src.nesvizh.osm.node.2333396880"
+    },
+    {
+      "id": "poi.nesvizh.osm.relation.14560689",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Фотодневник подтверждает четырёхъярусную башню рядом с костёлом; отдельная кирпичная башня видна на панораме Яндекс Карт от 15.04.2026.",
+          "sourceIds": [
+            "src.nesvizh.review.relation.14560689"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Замковая башня",
+      "category": "attraction",
+      "position": {
+        "lat": 53.2209636,
+        "lon": 26.6835684
+      },
+      "text": "Кирпичная башня у ограды Фарного костёла. На её фасадах выделяются белые обрамления арок.\n\nул. Мицкевича",
+      "sourceId": "src.nesvizh.osm.relation.14560689"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.128273320",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "В номинационном досье ЮНЕСКО плебания перечислена в составе исторической городской застройки.",
+          "sourceIds": [
+            "src.nesvizh.review.way.128273320"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Плебания при Фарном костёле",
+      "category": "attraction",
+      "position": {
+        "lat": 53.2205363,
+        "lon": 26.682598
+      },
+      "text": "Исторический дом католического прихода на улице Мицкевича.\n\nул. Мицкевича, 5",
+      "sourceId": "src.nesvizh.osm.way.128273320"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.384747688",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Точка карточки Яндекс Карт 53.221634, 26.679921 лежит внутри контура, в OSM указан открытый доступ.",
+          "sourceIds": [
+            "src.nesvizh.review.way.384747688"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "verified",
+          "value": "Стоянка с публичным доступом",
+          "sourceIds": [
+            "src.nesvizh.osm.way.384747688",
+            "src.nesvizh.review.way.384747688"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Парковка на улице Гейсика",
+      "category": "parking",
+      "position": {
+        "lat": 53.2216168,
+        "lon": 26.6799015
+      },
+      "text": "Уличная парковочная площадка в кварталах к северу от ратуши.\n\nул. Гейсика",
+      "sourceId": "src.nesvizh.osm.way.384747688"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.1172666792",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Точка карточки Яндекс Карт 53.221866, 26.680201 лежит внутри отдельного контура OSM.",
+          "sourceIds": [
+            "src.nesvizh.review.way.1172666792"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "unknown",
+          "value": "Условия доступа к стоянке требуют уточнения",
+          "sourceIds": [
+            "src.nesvizh.osm.way.1172666792",
+            "src.nesvizh.review.way.1172666792"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Парковочные места на улице Гейсика",
+      "category": "parking",
+      "position": {
+        "lat": 53.221882,
+        "lon": 26.6801705
+      },
+      "text": "Отдельный ряд парковочных мест вдоль улицы Гейсика.\n\nул. Гейсика",
+      "sourceId": "src.nesvizh.osm.way.1172666792"
+    },
+    {
+      "id": "poi.nesvizh.osm.way.974538832",
+      "facts": [
+        {
+          "key": "identification",
+          "state": "verified",
+          "value": "Точка карточки Яндекс Карт 53.223041, 26.681223 лежит внутри отдельного контура OSM.",
+          "sourceIds": [
+            "src.nesvizh.review.way.974538832"
+          ],
+          "checkedOn": "2026-11-20",
+          "reviewBy": null
+        },
+        {
+          "key": "access",
+          "state": "unknown",
+          "value": "Условия доступа к стоянке требуют уточнения",
+          "sourceIds": [
+            "src.nesvizh.osm.way.974538832",
+            "src.nesvizh.review.way.974538832"
+          ],
+          "checkedOn": null,
+          "reviewBy": null
+        }
+      ],
+      "route": null,
+      "name": "Парковка в северных кварталах",
+      "category": "parking",
+      "position": {
+        "lat": 53.2227415,
+        "lon": 26.6809422
+      },
+      "text": "Автомобильная площадка в северной части исторического центра.",
+      "sourceId": "src.nesvizh.osm.way.974538832"
+    }
+  ],
+  "scene": null
+}
