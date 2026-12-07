@@ -4,6 +4,16 @@ An offline iPhone guide to landmarks in Belarus. The first towns are Mir and Nes
 
 Status: in development, pilot scope is Mir and Nesvizh.
 
+## Screenshots
+
+<p>
+  <img src="screenshots/mir-day.jpg" width="240" alt="Mir miniature with nearby places">
+  <img src="screenshots/mir-castle-night.jpg" width="240" alt="Mir Castle at night">
+  <img src="screenshots/nesvizh-card.jpg" width="240" alt="Nesvizh Castle place card">
+</p>
+
+Map data © OpenStreetMap contributors.
+
 ## Stack
 
 - Swift, SwiftUI, RealityKit, ARKit, MapKit, iOS 18+
